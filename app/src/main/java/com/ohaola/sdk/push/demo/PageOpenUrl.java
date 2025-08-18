@@ -7,10 +7,10 @@ import android.widget.EditText;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import com.ohaola.sdk.push.OHLPushCallback;
 import com.ohaola.sdk.push.demo.dialog.DialogShell;
 import com.ohaola.sdk.push.demo.req.SimulateRequest;
 import com.ohaola.sdk.push.demo.utils.NetWorkHelper;
-import com.mob.pushsdk.MobPushCallback;
 import com.mob.tools.FakeActivity;
 
 import org.json.JSONException;
@@ -72,7 +72,7 @@ public class PageOpenUrl extends FakeActivity implements View.OnClickListener {
 //					new DialogShell(getContext()).autoDismissDialog(R.string.toast_input_not_allowed_null, null, 2);
 					return;
 				}
-				SimulateRequest.sendPush(1, content, 0, extras.toString(), null, new MobPushCallback<Boolean>() {
+				SimulateRequest.sendPush(1, content, 0, extras.toString(), null, new OHLPushCallback<Boolean>() {
 					public void onCallback(Boolean result) {
 //						Toast.makeText(getContext(), result ? R.string.toast_notify : R.string.toast_send_failed, Toast.LENGTH_SHORT).show();
 						if (result) {

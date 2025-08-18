@@ -14,14 +14,14 @@ import android.widget.ImageView;
 
 import com.mob.MobSDK;
 import com.mob.OperationCallback;
-import com.mob.pushsdk.MobPush;
-import com.mob.pushsdk.MobPushCallback;
-import com.mob.pushsdk.MobPushChannelConfigCallback;
-import com.mob.pushsdk.MobPushCustomMessage;
-import com.mob.pushsdk.MobPushLocalNotification;
-import com.mob.pushsdk.MobPushNotifyMessage;
-import com.mob.pushsdk.MobPushReceiver;
-import com.mob.pushsdk.MobPushResult;
+import com.ohaola.sdk.push.OHLPush;
+import com.ohaola.sdk.push.OHLPushCallback;
+import com.ohaola.sdk.push.OHLPushChannelConfigCallback;
+import com.ohaola.sdk.push.OHLPushCustomMessage;
+import com.ohaola.sdk.push.OHLPushLocalNotification;
+import com.ohaola.sdk.push.OHLPushNotifyMessage;
+import com.ohaola.sdk.push.OHLPushReceiver;
+import com.ohaola.sdk.push.OHLPushResult;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -56,19 +56,19 @@ public class TestActivity extends Activity implements View.OnClickListener {
     public static final int disableDefaultChannel = 0x18;
     public static final int setChannelConfigCallback = 0x19;
     public static final int uploadPLog = 0x20;
-    private static MobPushReceiver mobPushReceiver = new MobPushReceiver() {
+    private static OHLPushReceiver OHLPushReceiver = new OHLPushReceiver() {
         @Override
-        public void onCustomMessageReceive(Context context, MobPushCustomMessage message) {
+        public void onCustomMessageReceive(Context context, OHLPushCustomMessage message) {
 
         }
 
         @Override
-        public void onNotifyMessageReceive(Context context, MobPushNotifyMessage message) {
+        public void onNotifyMessageReceive(Context context, OHLPushNotifyMessage message) {
 
         }
 
         @Override
-        public void onNotifyMessageOpenedReceive(Context context, MobPushNotifyMessage message) {
+        public void onNotifyMessageOpenedReceive(Context context, OHLPushNotifyMessage message) {
 
         }
 
@@ -205,7 +205,7 @@ public class TestActivity extends Activity implements View.OnClickListener {
 
     public static void reRange() {
         Collections.shuffle(methods);
-        Log.d("Mobpush", "排序:\n" + methods.toString());
+        Log.d("OHLPush", "排序:\n" + methods.toString());
     }
 
     public static void invokeAllApi() {
@@ -217,207 +217,207 @@ public class TestActivity extends Activity implements View.OnClickListener {
     private static void innvoke(final int methodId) {
         switch (methodId) {
             case R.id.localGone:
-                boolean gone = MobPush.isLocalNotifyExpiredGone();
-                MobPush.setLocalNotifyExpiredGone(!gone);
-                Log.d("Mobpush", "是否处理本地过期通知：" + !gone);
+                boolean gone = OHLPush.isLocalNotifyExpiredGone();
+                OHLPush.setLocalNotifyExpiredGone(!gone);
+                Log.d("OHLPush", "是否处理本地过期通知：" + !gone);
                 break;
 
             case R.id.setPolicy_true:
-                Log.d("Mobpush", "同意隐私协议");
+                Log.d("OHLPush", "同意隐私协议");
                 //同意隐私协议
                 MobSDK.submitPolicyGrantResult(true, new OperationCallback<Void>() {
                     @Override
                     public void onComplete(Void aVoid) {
-                        MobPush.initMobPush();
-                        Log.d("Mobpush", "submitPolicyGrantResult  onComplete");
+                        OHLPush.initOHLPush();
+                        Log.d("OHLPush", "submitPolicyGrantResult  onComplete");
                     }
 
                     @Override
                     public void onFailure(Throwable throwable) {
-                        Log.d("Mobpush", "submitPolicyGrantResult  onFailure");
+                        Log.d("OHLPush", "submitPolicyGrantResult  onFailure");
                     }
                 });
                 break;
             case R.id.setPolicy_false:
-                Log.d("Mobpush", "不同意隐私协议");
+                Log.d("OHLPush", "不同意隐私协议");
                 //同意隐私协议
                 MobSDK.submitPolicyGrantResult(false, new OperationCallback<Void>() {
                     @Override
                     public void onComplete(Void aVoid) {
-                        MobPush.initMobPush();
-                        Log.d("Mobpush", "submitPolicyGrantResult  onComplete");
+                        OHLPush.initOHLPush();
+                        Log.d("OHLPush", "submitPolicyGrantResult  onComplete");
                     }
 
                     @Override
                     public void onFailure(Throwable throwable) {
-                        Log.d("Mobpush", "submitPolicyGrantResult  onFailure");
+                        Log.d("OHLPush", "submitPolicyGrantResult  onFailure");
                     }
                 });
                 break;
             case R.id.removeLargeIcon:
-                MobPush.setNotifyLargeIcon(-1);
-                Log.d("Mobpush", "去除图标成功");
+                OHLPush.setNotifyLargeIcon(-1);
+                Log.d("OHLPush", "去除图标成功");
                 break;
             case R.id.setLargeIcon:
-                MobPush.setNotifyLargeIcon(R.mipmap.ic_launcher);
-                Log.d("Mobpush", "设置图标成功");
+                OHLPush.setNotifyLargeIcon(R.mipmap.ic_launcher);
+                Log.d("OHLPush", "设置图标成功");
                 break;
             case R.id.getRid:
-                MobPush.getRegistrationId(new MobPushCallback<String>() {
+                OHLPush.getRegistrationId(new OHLPushCallback<String>() {
                     @Override
                     public void onCallback(String data) {
-                        Log.d("Mobpush", "rid:\n" + data);
+                        Log.d("OHLPush", "rid:\n" + data);
                     }
                 });
                 break;
             case R.id.getDeviceToken:
-                MobPush.getDeviceToken(new MobPushCallback<String>() {
+                OHLPush.getDeviceToken(new OHLPushCallback<String>() {
                     @Override
                     public void onCallback(final String data) {
-                        Log.d("Mobpush", "厂商token:\n" + data);
+                        Log.d("OHLPush", "厂商token:\n" + data);
                     }
                 });
                 break;
             case R.id.hiddenNotification:
-                MobPush.setAppForegroundHiddenNotification(true);
+                OHLPush.setAppForegroundHiddenNotification(true);
                 break;
             case R.id.showNotification:
-                MobPush.setAppForegroundHiddenNotification(false);
+                OHLPush.setAppForegroundHiddenNotification(false);
                 break;
             case R.id.bindMobile:
-                MobPush.bindPhoneNum("12345678911", new MobPushCallback<Boolean>() {
+                OHLPush.bindPhoneNum("12345678911", new OHLPushCallback<Boolean>() {
                     @Override
                     public void onCallback(Boolean data) {
                         if (data != null && data) {
-                            Log.d("Mobpush", "设置手机号成功");
+                            Log.d("OHLPush", "设置手机号成功");
                         } else {
-                            Log.d("Mobpush", "设置手机号失败");
+                            Log.d("OHLPush", "设置手机号失败");
                         }
                     }
                 });
                 break;
 
             case R.id.getMobile:
-                MobPush.getPhoneNum(new MobPushCallback<String>() {
+                OHLPush.getPhoneNum(new OHLPushCallback<String>() {
                     @Override
                     public void onCallback(String data) {
-                        Log.d("Mobpush", "手机号\n" + data);
+                        Log.d("OHLPush", "手机号\n" + data);
                     }
                 });
                 break;
             case R.id.setAlias:
-                MobPush.setAlias("11111");
+                OHLPush.setAlias("11111");
                 break;
             case R.id.deleteAlias:
-                MobPush.deleteAlias();
+                OHLPush.deleteAlias();
                 break;
             case R.id.getAlias:
-                MobPush.getAlias();
+                OHLPush.getAlias();
                 break;
             case R.id.addTags:
-                MobPush.addTags(new String[]{"abc"});
+                OHLPush.addTags(new String[]{"abc"});
                 break;
             case R.id.deleteTags:
-                MobPush.deleteTags(new String[]{"abc"});
+                OHLPush.deleteTags(new String[]{"abc"});
                 break;
             case R.id.getTags:
-                MobPush.getTags();
+                OHLPush.getTags();
                 break;
             case R.id.clearTags:
-                MobPush.cleanTags();
+                OHLPush.cleanTags();
                 break;
             case R.id.showBadge:
                 System.out.println(">>>>>>>>>>>>>>>>>>>>true");
-                MobPush.setShowBadge(true);
-                Log.d("Mobpush", "显示角标");
+                OHLPush.setShowBadge(true);
+                Log.d("OHLPush", "显示角标");
                 break;
             case R.id.notShowBadge:
                 System.out.println(">>>>>>>>>>>>>>>>>>>>false");
-                MobPush.setShowBadge(false);
-                Log.d("Mobpush", "关闭角标");
+                OHLPush.setShowBadge(false);
+                Log.d("OHLPush", "关闭角标");
                 break;
             case R.id.getShowBadge:
-                System.out.println(">>>>>>>>>>>>>>>>>>>>getShowBadge:" + MobPush.getShowBadge());
-                Log.d("Mobpush", "角标状态：\n" + MobPush.getShowBadge());
+                System.out.println(">>>>>>>>>>>>>>>>>>>>getShowBadge:" + OHLPush.getShowBadge());
+                Log.d("OHLPush", "角标状态：\n" + OHLPush.getShowBadge());
                 break;
             case R.id.btnSendLocal:
-                MobPushLocalNotification localNotification = new MobPushLocalNotification();
+                OHLPushLocalNotification localNotification = new OHLPushLocalNotification();
                 String content = "1";
                 localNotification.setNotificationId(Integer.valueOf(content));
                 localNotification.setContent("本地推送通知内容，notificationId：" + content);
                 localNotification.setTitle("本地推送通知标题");
-                MobPush.sendLocalNotification(localNotification, new MobPushCallback<MobPushResult>() {
+                OHLPush.sendLocalNotification(localNotification, new OHLPushCallback<OHLPushResult>() {
                     @Override
-                    public void onCallback(MobPushResult data) {
-                        Log.d("Mobpush", data != null && data.code == 0 ? "成功" : data.msg);
+                    public void onCallback(OHLPushResult data) {
+                        Log.d("OHLPush", data != null && data.code == 0 ? "成功" : data.msg);
                     }
                 });
                 break;
             case R.id.btnRemoveLocal:
-                MobPush.removeLocalNotification(Integer.valueOf(1));
+                OHLPush.removeLocalNotification(Integer.valueOf(1));
                 break;
             case R.id.btnClearLocal:
-                MobPush.clearLocalNotifications();
-                Log.d("Mobpush", "清除本地通知");
+                OHLPush.clearLocalNotifications();
+                Log.d("OHLPush", "清除本地通知");
                 break;
             case R.id.btnClearAll:
-                MobPush.clearAllNotification();
-                Log.d("Mobpush", "清除所有通知");
+                OHLPush.clearAllNotification();
+                Log.d("OHLPush", "清除所有通知");
                 break;
             case R.id.btnClearBadge:
-                MobPush.setBadgeCounts(0);
-                Log.d("Mobpush", "清除所有角标");
+                OHLPush.setBadgeCounts(0);
+                Log.d("OHLPush", "清除所有角标");
                 break;
             case R.id.restartPush:
-                MobPush.restartPush();
-                Log.d("Mobpush", "启动push");
+                OHLPush.restartPush();
+                Log.d("OHLPush", "启动push");
                 break;
             case R.id.stopPush:
-                MobPush.stopPush();
-                Log.d("Mobpush", "关闭push");
+                OHLPush.stopPush();
+                Log.d("OHLPush", "关闭push");
                 break;
 
             case R.id.check_tcp_btn:
-                MobPush.checkTcpStatus(new MobPushCallback<Boolean>() {
+                OHLPush.checkTcpStatus(new OHLPushCallback<Boolean>() {
                     @Override
                     public void onCallback(final Boolean data) {
-                        Log.d("Mobpush", MobSDK.getContext().getString(R.string.check_tcp_status) + ":" + data);
+                        Log.d("OHLPush", MobSDK.getContext().getString(R.string.check_tcp_status) + ":" + data);
                     }
                 });
                 break;
             case R.id.start_monitor_btn:
-                MobPush.startNotificationMonitor();
+                OHLPush.startNotificationMonitor();
                 break;
             case R.id.stop_monitor_btn:
-                MobPush.stopNotificationMonitor();
+                OHLPush.stopNotificationMonitor();
                 break;
             case R.id.setBadge: {
                 int badge = 1;
                 if (badge >= 0) {
-                    MobPush.setBadgeCounts(badge);
-                    Log.d("Mobpush", "已调用设置角标");
+                    OHLPush.setBadgeCounts(badge);
+                    Log.d("OHLPush", "已调用设置角标");
                 } else {
-                    Log.d("Mobpush", "请正确设置角标数！！！");
+                    Log.d("OHLPush", "请正确设置角标数！！！");
                 }
             }
             break;
             case addPushReceiver:
-                MobPush.addPushReceiver(mobPushReceiver);
+                OHLPush.addPushReceiver(OHLPushReceiver);
                 break;
             case removePushReceiver:
-                MobPush.removePushReceiver(mobPushReceiver);
+                OHLPush.removePushReceiver(OHLPushReceiver);
                 break;
             case addPushReceiverInMain:
-                MobPush.addPushReceiverInMain(MobSDK.getContext(),mobPushReceiver);
+                OHLPush.addPushReceiverInMain(MobSDK.getContext(),OHLPushReceiver);
                 break;
             case setClickNotificationToLaunchMainActivity:
-                MobPush.setClickNotificationToLaunchMainActivity(true);
+                OHLPush.setClickNotificationToLaunchMainActivity(true);
                 break;
             case isPushStopped:
-                Log.e("mobpush","isstop"+MobPush.isPushStopped());
+                Log.e("OHLPush","isstop"+OHLPush.isPushStopped());
                 break;
             case isPushStopped_callback:
-                MobPush.isPushStopped(new MobPushCallback<Boolean>() {
+                OHLPush.isPushStopped(new OHLPushCallback<Boolean>() {
                     @Override
                     public void onCallback(Boolean data) {
 
@@ -425,47 +425,47 @@ public class TestActivity extends Activity implements View.OnClickListener {
                 });
                 break;
             case replaceTags:
-                MobPush.replaceTags(new String[]{"AA"});
+                OHLPush.replaceTags(new String[]{"AA"});
                 break;
             case setSilenceTime:
-                MobPush.setSilenceTime(1,1,2,2);
+                OHLPush.setSilenceTime(1,1,2,2);
                 break;
             case addLocalNotification:
-                MobPush.addLocalNotification(new MobPushLocalNotification());
+                OHLPush.addLocalNotification(new OHLPushLocalNotification());
                 break;
             case setNotifyIcon:
-                MobPush.setNotifyIcon(R.id.icon);
+                OHLPush.setNotifyIcon(R.id.icon);
                 break;
             case setDeviceTokenByUser:
-                MobPush.setDeviceTokenByUser("aaa");
+                OHLPush.setDeviceTokenByUser("aaa");
                 break;
             case setDeviceTokenByUser_channel:
-                MobPush.setDeviceTokenByUser("hua","bb");
+                OHLPush.setDeviceTokenByUser("hua","bb");
                 break;
             case notificationClickAck:
-                MobPush.notificationClickAck(new Intent());
+                OHLPush.notificationClickAck(new Intent());
                 break;
             case setNotificationMaxCount:
-                MobPush.setNotificationMaxCount(6);
+                OHLPush.setNotificationMaxCount(6);
                 break;
             case setNotificationGroupEnable:
-                MobPush.setNotificationGroupEnable(true);
+                OHLPush.setNotificationGroupEnable(true);
                 break;
             case getNotificationGroupEnable:
-                MobPush.getNotificationGroupEnable();
+                OHLPush.getNotificationGroupEnable();
                 break;
             case getNotificationMaxCount:
-                Log.e("mobpush","getNotificationMaxCount:"+MobPush.getNotificationMaxCount());
-                MobPush.setDeviceTokenByUser("aaa");
+                Log.e("OHLPush","getNotificationMaxCount:"+OHLPush.getNotificationMaxCount());
+                OHLPush.setDeviceTokenByUser("aaa");
                 break;
             case controlSCA:
-                MobPush.controlSCA(true);
+                OHLPush.controlSCA(true);
                 break;
             case disableDefaultChannel:
-                MobPush.disableDefaultChannel(false);
+                OHLPush.disableDefaultChannel(false);
                 break;
             case setChannelConfigCallback:
-                MobPush.setChannelConfigCallback(new MobPushChannelConfigCallback() {
+                OHLPush.setChannelConfigCallback(new OHLPushChannelConfigCallback() {
                     @Override
                     public NotificationChannel getDefaultNotificationChannel() {
                         return super.getDefaultNotificationChannel();
@@ -478,7 +478,7 @@ public class TestActivity extends Activity implements View.OnClickListener {
                 });
                 break;
             case uploadPLog:
-                MobPush.uploadPLog();
+                OHLPush.uploadPLog();
                 break;
 
         }

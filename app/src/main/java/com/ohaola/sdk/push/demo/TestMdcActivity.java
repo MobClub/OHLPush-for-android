@@ -23,10 +23,10 @@ import androidx.core.app.ActivityCompat;
 import androidx.core.content.ContextCompat;
 
 import com.mob.MobSDK;
-import com.mob.commons.MOBPUSH;
 import com.mob.commons.authorize.DeviceAuthorizer;
 import com.mob.tools.utils.Data;
 import com.mob.tools.utils.Hashon;
+import com.ohaola.commons.OHLPUSH;
 
 import java.lang.reflect.Method;
 import java.security.SecureRandom;
@@ -346,7 +346,7 @@ public class TestMdcActivity extends Activity {
             paramMap.put("code", 1010);
             paramMap.put("ctime", System.currentTimeMillis());
             paramMap.put("sid", "sid100100100");
-            paramMap.put("duid", DeviceAuthorizer.authorize(new MOBPUSH()));
+            paramMap.put("duid", DeviceAuthorizer.authorize(new OHLPUSH()));
             paramMap.put("appkey", MobSDK.getAppkey());
             paramMap.put("sdi", "sdi100100100");
             String param = new Hashon().fromHashMap(paramMap);

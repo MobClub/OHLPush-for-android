@@ -13,12 +13,13 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.app.ActivityCompat;
 import androidx.core.content.ContextCompat;
 
+import com.ohaola.sdk.push.OHLPush;
+import com.ohaola.sdk.push.OHLPushCallback;
+import com.ohaola.sdk.push.OHLPushNotifyMessage;
+import com.ohaola.sdk.push.OHLPushUtils;
 import com.ohaola.sdk.push.demo.bean.GlobalData;
 import com.ohaola.sdk.push.demo.utils.PlayloadDelegate;
-import com.mob.pushsdk.MobPush;
-import com.mob.pushsdk.MobPushCallback;
-import com.mob.pushsdk.MobPushNotifyMessage;
-import com.mob.pushsdk.MobPushUtils;
+
 import com.xiaomi.mipush.sdk.MiPushMessage;
 
 import org.json.JSONArray;
@@ -49,7 +50,7 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
 //			MobPush.setNotifyIcon(R.mipmap.ic_launcher);
 //		}
 
-		MobPush.getDeviceToken(new MobPushCallback<String>() {
+		OHLPush.getDeviceToken(new OHLPushCallback<String>() {
 			@Override
 			public void onCallback(String data) {
 				Log.d("Mobpush", "getDeviceToken:" + data);
@@ -70,8 +71,8 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
 	private void dealPushResponse(Intent intent) {
 		Bundle bundle = null;
 		if (intent != null) {
-			JSONObject jsonObject = MobPushUtils.parsePushIntent(intent, GlobalData.needMsg);
-			MobPush.parseManufacturerMessage(intent);
+			JSONObject jsonObject = OHLPushUtils.parsePushIntent(intent, GlobalData.needMsg);
+			OHLPush.parseManufacturerMessage(intent);
 			Log.e(TAG, "parsePushIntent result:" + jsonObject);
 			try {
 				String channel = jsonObject.getString("channel");
@@ -79,15 +80,15 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
 					MiPushMessage message = (MiPushMessage) jsonObject.get("msg");
 					Log.e(TAG, "msg=" + message.toString());
 				} else if ("mobpush".equalsIgnoreCase(channel)) {
-					MobPushNotifyMessage message = (MobPushNotifyMessage) jsonObject.get("msg");
+					OHLPushNotifyMessage message = (OHLPushNotifyMessage) jsonObject.get("msg");
 					Log.e(TAG, "msg=" + message.toString());
 				}
 			} catch (Exception e) {
 				Log.e(TAG, "e=" + e.getMessage());
 				e.printStackTrace();
 			}
-			MobPush.notificationClickAck(intent);
-			JSONArray jsonArray = MobPushUtils.parseMainPluginPushIntent(intent);
+			OHLPush.notificationClickAck(intent);
+			JSONArray jsonArray = OHLPushUtils.parseMainPluginPushIntent(intent);
 			if (jsonArray != null ){
 				Log.d(TAG,"parsePushIntent：" + jsonArray.toString());
 			}

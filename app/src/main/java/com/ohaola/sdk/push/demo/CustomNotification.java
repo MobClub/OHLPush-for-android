@@ -16,21 +16,22 @@ import android.text.TextUtils;
 import android.widget.Toast;
 
 import com.mob.MobSDK;
-import com.mob.pushsdk.MobPushCustomNotification;
-import com.mob.pushsdk.MobPushNotifyMessage;
-import com.mob.pushsdk.MobPushTailorNotification;
+import com.ohaola.sdk.push.OHLPushCustomNotification;
+import com.ohaola.sdk.push.OHLPushNotifyMessage;
+import com.ohaola.sdk.push.OHLPushTailorNotification;
+
 
 /**
  * Created by jychen on 2018/4/3.
  */
 
-public class CustomNotification extends MobPushTailorNotification implements MobPushCustomNotification {
+public class CustomNotification extends OHLPushTailorNotification implements OHLPushCustomNotification {
     private static final String CHANNELID = "mobpush_notify";
     private static final String CHANNELNAME = "Channel";
     private Handler handler = new Handler(Looper.getMainLooper());
 
     @Override
-    public Notification getNotification(final Context context, NotificationManager notificationManager, MobPushNotifyMessage mobPushNotifyMessage) {
+    public Notification getNotification(final Context context, NotificationManager notificationManager, OHLPushNotifyMessage mobPushNotifyMessage) {
         handler.post(new Runnable() {
             @Override
             public void run() {
@@ -109,11 +110,11 @@ public class CustomNotification extends MobPushTailorNotification implements Mob
         String styleContent = mobPushNotifyMessage.getStyleContent();
         String[] inboxStyleContent = mobPushNotifyMessage.getInboxStyleContent();
         if (Build.VERSION.SDK_INT >= 16) {
-            if (style == MobPushNotifyMessage.STYLE_BIG_TEXT) {    //大段文本
+            if (style == OHLPushNotifyMessage.STYLE_BIG_TEXT) {    //大段文本
                 Notification.BigTextStyle textStyle = new Notification.BigTextStyle();
                 textStyle.setBigContentTitle(title).bigText(styleContent);
                 builder.setStyle(textStyle);
-            } else if (style == MobPushNotifyMessage.STYLE_INBOX) {//收件箱
+            } else if (style == OHLPushNotifyMessage.STYLE_INBOX) {//收件箱
                 Notification.InboxStyle textStyle = new Notification.InboxStyle();
                 textStyle.setBigContentTitle(title);
                 if (inboxStyleContent != null && inboxStyleContent.length > 0) {
@@ -125,7 +126,7 @@ public class CustomNotification extends MobPushTailorNotification implements Mob
                     }
                 }
                 builder.setStyle(textStyle);
-            } else if (style == MobPushNotifyMessage.STYLE_BIG_PICTURE) {//大图类型
+            } else if (style == OHLPushNotifyMessage.STYLE_BIG_PICTURE) {//大图类型
                 Notification.BigPictureStyle textStyle = new Notification.BigPictureStyle();
                 Bitmap bitmap = BitmapFactory.decodeFile(styleContent);
                 if (bitmap != null) {
@@ -204,11 +205,11 @@ public class CustomNotification extends MobPushTailorNotification implements Mob
             }
         }
         if (Build.VERSION.SDK_INT >= 16) {
-            if (style == MobPushNotifyMessage.STYLE_BIG_TEXT) {    //大段文本
+            if (style == OHLPushNotifyMessage.STYLE_BIG_TEXT) {    //大段文本
                 Notification.BigTextStyle textStyle = new Notification.BigTextStyle();
                 textStyle.setBigContentTitle(title).bigText(styleContent);
                 builder.setStyle(textStyle);
-            } else if (style == MobPushNotifyMessage.STYLE_INBOX) {//收件箱
+            } else if (style == OHLPushNotifyMessage.STYLE_INBOX) {//收件箱
                 Notification.InboxStyle textStyle = new Notification.InboxStyle();
                 textStyle.setBigContentTitle(title);
                 if (inboxStyleContent != null && inboxStyleContent.length > 0) {
@@ -220,7 +221,7 @@ public class CustomNotification extends MobPushTailorNotification implements Mob
                     }
                 }
                 builder.setStyle(textStyle);
-            } else if (style == MobPushNotifyMessage.STYLE_BIG_PICTURE) {//大图类型
+            } else if (style == OHLPushNotifyMessage.STYLE_BIG_PICTURE) {//大图类型
                 Notification.BigPictureStyle textStyle = new Notification.BigPictureStyle();
                 Bitmap bitmap = BitmapFactory.decodeFile(styleContent);
                 if (bitmap != null) {

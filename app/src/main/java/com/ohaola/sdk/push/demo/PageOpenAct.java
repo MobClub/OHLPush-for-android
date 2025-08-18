@@ -7,10 +7,10 @@ import android.widget.EditText;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import com.ohaola.sdk.push.OHLPushCallback;
 import com.ohaola.sdk.push.demo.dialog.DialogShell;
 import com.ohaola.sdk.push.demo.req.SimulateRequest;
 import com.ohaola.sdk.push.demo.utils.NetWorkHelper;
-import com.mob.pushsdk.MobPushCallback;
 import com.mob.tools.FakeActivity;
 
 import org.json.JSONException;
@@ -97,7 +97,7 @@ public class PageOpenAct extends FakeActivity implements View.OnClickListener {
 					e.printStackTrace();
 				}
 
-				SimulateRequest.sendPush(1, content, 0, null, null, openScheme, data.toString(), new MobPushCallback<Boolean>() {
+				SimulateRequest.sendPush(1, content, 0, null, null, openScheme, data.toString(), new OHLPushCallback<Boolean>() {
 					public void onCallback(Boolean result) {
 						if (result) {
 							new DialogShell(getContext()).autoDismissDialog(R.string.toast_notify_open_act, null, 2);

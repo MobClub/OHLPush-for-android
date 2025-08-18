@@ -8,19 +8,19 @@ import android.widget.EditText;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import com.ohaola.sdk.push.OHLPush;
+import com.ohaola.sdk.push.OHLPushCallback;
+import com.ohaola.sdk.push.OHLPushCustomMessage;
+import com.ohaola.sdk.push.OHLPushNotifyMessage;
+import com.ohaola.sdk.push.OHLPushReceiver;
 import com.ohaola.sdk.push.demo.dialog.DialogShell;
 import com.ohaola.sdk.push.demo.dialog.PushPopWindow;
 import com.ohaola.sdk.push.demo.req.SimulateRequest;
 import com.ohaola.sdk.push.demo.utils.NetWorkHelper;
-import com.mob.pushsdk.MobPush;
-import com.mob.pushsdk.MobPushCallback;
-import com.mob.pushsdk.MobPushCustomMessage;
-import com.mob.pushsdk.MobPushNotifyMessage;
-import com.mob.pushsdk.MobPushReceiver;
 import com.mob.tools.FakeActivity;
 
 public class PageAppNotify extends FakeActivity implements View.OnClickListener {
-	private MobPushReceiver receiver;
+	private OHLPushReceiver receiver;
 	private EditText etContent;
 
 	protected int onSetTheme(int resid, boolean atLaunch) {
@@ -39,8 +39,8 @@ public class PageAppNotify extends FakeActivity implements View.OnClickListener 
 		findViewById(R.id.ivBack).setOnClickListener(this);
 		findViewById(R.id.btnTest).setOnClickListener(this);
 
-		receiver = new MobPushReceiver() {
-			public void onCustomMessageReceive(final Context context, final MobPushCustomMessage message) {
+		receiver = new OHLPushReceiver() {
+			public void onCustomMessageReceive(final Context context, final OHLPushCustomMessage message) {
 				//自定义消息回调
 				if (message != null) {
 					new PushPopWindow(activity, message.getContent()).show();
@@ -48,12 +48,12 @@ public class PageAppNotify extends FakeActivity implements View.OnClickListener 
 			}
 
 			@Override
-			public void onNotifyMessageReceive(Context context, MobPushNotifyMessage message) {
+			public void onNotifyMessageReceive(Context context, OHLPushNotifyMessage message) {
 				//通知回调
 			}
 
 			@Override
-			public void onNotifyMessageOpenedReceive(Context context, MobPushNotifyMessage message) {
+			public void onNotifyMessageOpenedReceive(Context context, OHLPushNotifyMessage message) {
 				//默认通知栏通知的点击事件回调
 			}
 
@@ -67,7 +67,7 @@ public class PageAppNotify extends FakeActivity implements View.OnClickListener 
 				//别名增删查操作回调
 			}
 		};
-		MobPush.addPushReceiver(receiver);
+		OHLPush.addPushReceiver(receiver);
 	}
 
 	public void onClick(View v) {
@@ -84,7 +84,7 @@ public class PageAppNotify extends FakeActivity implements View.OnClickListener 
 				}
 				Toast.makeText(getContext(), R.string.toast_send_success, Toast.LENGTH_SHORT).show();
 //				new DialogShell(getContext()).autoDismissDialog(R.string.toast_send_success, null, 2);
-				SimulateRequest.sendPush(2, content, 0, null, null, new MobPushCallback<Boolean>() {
+				SimulateRequest.sendPush(2, content, 0, null, null, new OHLPushCallback<Boolean>() {
 					public void onCallback(Boolean result) {
 						if (!result) {
 							if (!NetWorkHelper.netWorkCanUse(null)) {
@@ -101,6 +101,6 @@ public class PageAppNotify extends FakeActivity implements View.OnClickListener 
 	}
 
 	public void onDestroy() {
-		MobPush.removePushReceiver(receiver);
+		OHLPush.removePushReceiver(receiver);
 	}
 }

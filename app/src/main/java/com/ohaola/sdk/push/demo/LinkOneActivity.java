@@ -9,10 +9,10 @@ import android.view.View;
 import android.widget.ImageView;
 import android.widget.TextView;
 
+import com.ohaola.sdk.push.OHLPush;
+import com.ohaola.sdk.push.OHLPushNotifyMessage;
+import com.ohaola.sdk.push.OHLPushUtils;
 import com.ohaola.sdk.push.demo.bean.GlobalData;
-import com.mob.pushsdk.MobPush;
-import com.mob.pushsdk.MobPushNotifyMessage;
-import com.mob.pushsdk.MobPushUtils;
 import com.xiaomi.mipush.sdk.MiPushMessage;
 
 import org.json.JSONObject;
@@ -29,20 +29,20 @@ import java.util.Set;
  * <action android:name="android.intent.action.VIEW" />
  * <category android:name="android.intent.category.DEFAULT" />
  * <data
- * android:host="com.mob.mobpush.linkone"
+ * android:host="com.mob.com.ohaola.sdk.push.OHLPush.linkone"
  * android:scheme="mlink" />
  * </intent-filter>
  * <p>
  * </activity>
  * 需添加intent-filter，配置相关action、category和data信息
  * 通过scheme://host格式填写scheme字段信息来进行指定界面推送。
- * 如果scheme指定界面携带附加数据，MobPush、魅族、小米、华为等四个推送通道进行了默认处理，把指定界面的附加数据统一放入了"data"的intent extra中，
+ * 如果scheme指定界面携带附加数据，com.ohaola.sdk.push.OHLPush、魅族、小米、华为等四个推送通道进行了默认处理，把指定界面的附加数据统一放入了"data"的intent extra中，
  * 可通过getIntent().getExtras.get("data")获取附加数据；
  * 而FCM（应用非前台情况下）、OPPO通道的特殊性，无法进行默认处理，需在启动页中获取附加字段单独处理界面跳转和附加数据的传入。
  */
 public class LinkOneActivity extends Activity implements View.OnClickListener {
 	private final static String MOB_PUSH_NORMAL_SCHEME_PLAYLOAD_KEY = "data";
-	private static final String TAG = "Mobpush";
+	private static final String TAG = "OHLPush";
 
 	private TextView tvTitle;
 	private ImageView ivBack;
@@ -55,7 +55,7 @@ public class LinkOneActivity extends Activity implements View.OnClickListener {
 		findView();
 		initView();
 		initData();
-		MobPush.uploadPLog();
+		OHLPush.uploadPLog();
 	}
 
 	@Override
@@ -80,8 +80,8 @@ public class LinkOneActivity extends Activity implements View.OnClickListener {
 		Intent intent = getIntent();
 		Uri uri = intent.getData();
 		if (intent != null) {
-			MobPushUtils.parseSchemePluginPushIntent(intent);
-			System.out.println("MobPush linkone intent---" + intent.toUri(Intent.URI_INTENT_SCHEME));
+			OHLPushUtils.parseSchemePluginPushIntent(intent);
+			System.out.println("OHLPush linkone intent---" + intent.toUri(Intent.URI_INTENT_SCHEME));
 		}
 
 		StringBuilder sb = new StringBuilder();
@@ -102,20 +102,20 @@ public class LinkOneActivity extends Activity implements View.OnClickListener {
 			sb.append("\n" + "bundle toString :" + bundle.toString());
 			Set<String> keySet = bundle.keySet();
 			for (String key : keySet) {
-				System.out.println("MobPush linkone bundle------------->" + key+"："+bundle.get(key));
+				System.out.println("OHLPush linkone bundle------------->" + key+"："+bundle.get(key));
 			}
 		}
 		tv.setText(sb);
-		JSONObject jsonObject = MobPushUtils.parsePushIntent(intent, GlobalData.needMsg);
-		MobPush.parseManufacturerMessage(intent);
+		JSONObject jsonObject = OHLPushUtils.parsePushIntent(intent, GlobalData.needMsg);
+		OHLPush.parseManufacturerMessage(intent);
 		Log.e(TAG,"parsePushIntent result:"+jsonObject);
 		try {
 			String channel = jsonObject.getString("channel");
 			if ("xiaomi".equalsIgnoreCase(channel)) {
 				MiPushMessage message= (MiPushMessage) jsonObject.get("msg");
 				Log.e(TAG,"msg="+message.toString());
-			}else if ("mobpush".equalsIgnoreCase(channel)) {
-				MobPushNotifyMessage message= (MobPushNotifyMessage) jsonObject.get("msg");
+			}else if ("OHLPush".equalsIgnoreCase(channel)) {
+				OHLPushNotifyMessage message= (OHLPushNotifyMessage) jsonObject.get("msg");
 				Log.e(TAG,"msg="+message.toString());
 			}
 		} catch (Exception e) {

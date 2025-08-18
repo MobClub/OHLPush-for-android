@@ -13,8 +13,8 @@ import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 
-import com.mob.pushsdk.MobPush;
-import com.mob.pushsdk.MobPushUtils;
+import com.ohaola.sdk.push.OHLPush;
+import com.ohaola.sdk.push.OHLPushUtils;
 
 import java.util.Set;
 
@@ -85,8 +85,8 @@ public class LinkTreeActivity extends Activity implements View.OnClickListener {
 		Intent intent = getIntent();
 		Uri uri = intent.getData();
 		if (intent != null) {
-			MobPushUtils.parseSchemePluginPushIntent(intent);
-			MobPush.notificationClickAck(intent);
+			OHLPushUtils.parseSchemePluginPushIntent(intent);
+			OHLPush.notificationClickAck(intent);
 			System.out.println("MobPush linkone intent---" + intent.toUri(Intent.URI_INTENT_SCHEME));
 		}
 

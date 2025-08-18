@@ -10,9 +10,9 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import com.mob.MobSDK;
+import com.ohaola.sdk.push.OHLPush;
+import com.ohaola.sdk.push.OHLPushLocalNotification;
 import com.ohaola.sdk.push.demo.dialog.DialogShell;
-import com.mob.pushsdk.MobPush;
-import com.mob.pushsdk.MobPushLocalNotification;
 import com.mob.tools.FakeActivity;
 import com.mob.tools.utils.DeviceHelper;
 
@@ -95,7 +95,7 @@ public class PageLocal extends FakeActivity implements View.OnClickListener {
 //					new DialogShell(getContext()).autoDismissDialog(R.string.toast_input_not_allowed_null, null, 2);
 					return;
 				}
-				MobPushLocalNotification notification = new MobPushLocalNotification();
+				OHLPushLocalNotification notification = new OHLPushLocalNotification();
 				String appName = DeviceHelper.getInstance(getContext()).getAppName();
 				notification.setTitle(TextUtils.isEmpty(appName) ? getContext().getString(R.string.item_local) : appName);
 				notification.setContent(content);
@@ -103,7 +103,7 @@ public class PageLocal extends FakeActivity implements View.OnClickListener {
 				notification.setNotificationId(new Random().nextInt());
 				notification.setTimestamp(currentChooseTime * 60 * 1000 + System.currentTimeMillis());
 				notification.setNotifySound(soundName);
-				MobPush.addLocalNotification(notification);
+				OHLPush.addLocalNotification(notification);
 //				Toast.makeText(getContext(), activity.getString(R.string.toast_timing, currentChooseTime + "min"), Toast.LENGTH_SHORT).show();
 				new DialogShell(getContext()).autoDismissDialog(R.string.toast_timing, currentChooseTime + "min", 2);
 			}

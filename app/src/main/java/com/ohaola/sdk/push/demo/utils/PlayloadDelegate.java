@@ -7,8 +7,8 @@ import android.os.Bundle;
 import android.text.TextUtils;
 import android.util.Log;
 
+import com.ohaola.sdk.push.OHLPushNotifyMessage;
 import com.ohaola.sdk.push.demo.web.WebViewPage;
-import com.mob.pushsdk.MobPushNotifyMessage;
 import com.mob.tools.utils.Hashon;
 
 import java.io.Serializable;
@@ -139,7 +139,7 @@ public class PlayloadDelegate {
 	private HashMap<String, Object> parseNormalPlayload(Bundle bundle) {
 		HashMap hashMap = null;
 		try {
-			MobPushNotifyMessage notifyMessage = (MobPushNotifyMessage) bundle.getSerializable(MOB_PUSH_NORMAL_PLAYLOAD_KEY);
+			OHLPushNotifyMessage notifyMessage = (OHLPushNotifyMessage) bundle.getSerializable(MOB_PUSH_NORMAL_PLAYLOAD_KEY);
 			if (notifyMessage != null) {
 				if (notifyMessage.isClickFromButton()){
 					hashMap = notifyMessage.getClickButton().getExtrasMap();

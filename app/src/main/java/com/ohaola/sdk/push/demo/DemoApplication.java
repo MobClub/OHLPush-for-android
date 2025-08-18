@@ -10,17 +10,16 @@ import android.widget.Toast;
 
 import com.mob.MobApplication;
 import com.mob.MobSDK;
+import com.ohaola.sdk.push.OHLPush;
+import com.ohaola.sdk.push.OHLPushCustomMessage;
+import com.ohaola.sdk.push.OHLPushInAppMessage;
+import com.ohaola.sdk.push.OHLPushInAppMessageReceiver;
+import com.ohaola.sdk.push.OHLPushNotifyMessage;
+import com.ohaola.sdk.push.PushReceiver;
 import com.ohaola.sdk.push.demo.bean.GlobalData;
 import com.ohaola.sdk.push.demo.dialog.CommonMessageDialog;
 import com.ohaola.sdk.push.demo.utils.Consts;
-import com.mob.pushsdk.MobPush;
-import com.mob.pushsdk.MobPushCallback;
-import com.mob.pushsdk.MobPushCustomMessage;
-import com.mob.pushsdk.MobPushGeofence;
-import com.mob.pushsdk.MobPushInAppMessage;
-import com.mob.pushsdk.MobPushInAppMessageReceiver;
-import com.mob.pushsdk.MobPushNotifyMessage;
-import com.mob.pushsdk.PushReceiver;
+
 import com.mob.tools.utils.HashonHelper;
 import com.tencent.bugly.crashreport.CrashReport;
 
@@ -42,24 +41,24 @@ public class DemoApplication extends MobApplication {
 		CrashReport.initCrashReport(getApplicationContext(), "00adad5cb6", true);
 //		TestActivity.reRange();
 //		TestActivity.invokeAllApi();
-		//防止多进程注册多次  可以在MainActivity或者其他页面注册MobPushReceiver
+		//防止多进程注册多次  可以在MainActivity或者其他页面注册OHLPushReceiver
 		String processName = getProcessName(this);
 		if (getPackageName().equals(processName)) {
-			MobPush.setGeofenceReceiver(new MobPushCallback<List<MobPushGeofence>>() {
-				@Override
-				public void onCallback(List<MobPushGeofence> mobPushGeofences) {
-					System.out.println("DemoApplication GeofenceReceiver:" + HashonHelper.fromObject(mobPushGeofences));
-					String json = "触发地理围栏：" + HashonHelper.fromObject(mobPushGeofences);
-					Message msg = new Message();
-					msg.what = Consts.TYPE_GF;
-					msg.obj = json;
-					handler.sendMessage(msg);
-				}
-			});
+//			OHLPush.setGeofenceReceiver(new OHLPushCallback<List<OHLPushGeofence>>() {
+//				@Override
+//				public void onCallback(List<OHLPushGeofence> OHLPushGeofences) {
+//					System.out.println("DemoApplication GeofenceReceiver:" + HashonHelper.fromObject(OHLPushGeofences));
+//					String json = "触发地理围栏：" + HashonHelper.fromObject(OHLPushGeofences);
+//					Message msg = new Message();
+//					msg.what = Consts.TYPE_GF;
+//					msg.obj = json;
+//					handler.sendMessage(msg);
+//				}
+//			});
 
-			MobPush.addPushReceiver(
+			OHLPush.addPushReceiver(
 					new PushReceiver()
-//					new MobPushReceiver()
+//					new OHLPushReceiver()
 					{
 						@Override
 						public void onCommandReceive(int type, Map<String, Object> map) {
@@ -80,7 +79,7 @@ public class DemoApplication extends MobApplication {
 						}
 
 						@Override
-						public void onCustomMessageReceive(Context context, MobPushCustomMessage message) {
+						public void onCustomMessageReceive(Context context, OHLPushCustomMessage message) {
 							//接收自定义消息(透传)
 							System.out.println("onCustomMessageReceive:" + message.toString());
 							Message msg = new Message();
@@ -91,9 +90,9 @@ public class DemoApplication extends MobApplication {
 						}
 
 						@Override
-						public void onNotifyMessageReceive(Context context, MobPushNotifyMessage message) {
+						public void onNotifyMessageReceive(Context context, OHLPushNotifyMessage message) {
 							//接收通知消
-							System.out.println("MobPush onNotifyMessageReceive:" + message.toString());
+							System.out.println("OHLPush onNotifyMessageReceive:" + message.toString());
 							Message msg = new Message();
 							msg.what = Consts.TYPE_NOTIFY_ARRIVER;
 							msg.obj = "Message Receive:" + message.toString();
@@ -101,9 +100,9 @@ public class DemoApplication extends MobApplication {
 						}
 
 						@Override
-						public void onNotifyMessageOpenedReceive(Context context, MobPushNotifyMessage message) {
+						public void onNotifyMessageOpenedReceive(Context context, OHLPushNotifyMessage message) {
 							//接收通知消息被点击事件
-							System.out.println("MobPush onNotifyMessageOpenedReceive:" + message.toString());
+							System.out.println("OHLPush onNotifyMessageOpenedReceive:" + message.toString());
 							Message msg = new Message();
 							msg.what = Consts.TYPE_NOTIFY_CLICK;
 							if (message.isClickFromButton()) {
@@ -135,11 +134,11 @@ public class DemoApplication extends MobApplication {
 						}
 					});
 
-			MobPush.setInAppMessageReceiver(new MobPushInAppMessageReceiver() {
+			OHLPush.setInAppMessageReceiver(new OHLPushInAppMessageReceiver() {
 				@Override
-				public void onInAppMessageReceive(Context context, MobPushInAppMessage mobPushInAppMessage) {
-					System.out.println("DemoApplication onInAppMessageReceive:" + HashonHelper.fromObject(mobPushInAppMessage));
-					String json = "应用内消息到达：" + HashonHelper.fromObject(mobPushInAppMessage);
+				public void onInAppMessageReceive(Context context, OHLPushInAppMessage OHLPushInAppMessage) {
+					System.out.println("DemoApplication onInAppMessageReceive:" + HashonHelper.fromObject(OHLPushInAppMessage));
+					String json = "应用内消息到达：" + HashonHelper.fromObject(OHLPushInAppMessage);
 //					Toast.makeText(MobSDK.getContext(), msg, Toast.LENGTH_SHORT).show();
 					Message msg = new Message();
 					msg.what = Consts.TYPE_IN_APP_ARRIVER;
@@ -148,9 +147,9 @@ public class DemoApplication extends MobApplication {
 				}
 
 				@Override
-				public void onInAppMessageShow(Context context, MobPushInAppMessage mobPushInAppMessage) {
-					System.out.println("DemoApplication onInAppMessageShow:" + HashonHelper.fromObject(mobPushInAppMessage));
-					String json = "应用内消息展示：" + HashonHelper.fromObject(mobPushInAppMessage);
+				public void onInAppMessageShow(Context context, OHLPushInAppMessage OHLPushInAppMessage) {
+					System.out.println("DemoApplication onInAppMessageShow:" + HashonHelper.fromObject(OHLPushInAppMessage));
+					String json = "应用内消息展示：" + HashonHelper.fromObject(OHLPushInAppMessage);
 //					Toast.makeText(MobSDK.getContext(), msg, Toast.LENGTH_SHORT).show();
 					Message msg = new Message();
 					msg.what = Consts.TYPE_IN_APP_SHOW;
@@ -159,9 +158,9 @@ public class DemoApplication extends MobApplication {
 				}
 
 				@Override
-				public void onInAppMessageClick(Context context, MobPushInAppMessage mobPushInAppMessage) {
-					System.out.println("DemoApplication onInAppMessageClick:" + HashonHelper.fromObject(mobPushInAppMessage));
-					String json = "应用内消息点击：" + HashonHelper.fromObject(mobPushInAppMessage);
+				public void onInAppMessageClick(Context context, OHLPushInAppMessage OHLPushInAppMessage) {
+					System.out.println("DemoApplication onInAppMessageClick:" + HashonHelper.fromObject(OHLPushInAppMessage));
+					String json = "应用内消息点击：" + HashonHelper.fromObject(OHLPushInAppMessage);
 //					Toast.makeText(MobSDK.getContext(), msg, Toast.LENGTH_SHORT).show();
 					Message msg = new Message();
 					msg.what = Consts.TYPE_IN_APP_CLICK;

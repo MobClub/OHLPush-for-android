@@ -11,10 +11,10 @@ import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 
 import com.mob.MobSDK;
+import com.ohaola.sdk.push.OHLPush;
+import com.ohaola.sdk.push.OHLPushCallback;
 import com.ohaola.sdk.push.demo.R;
 import com.ohaola.sdk.push.demo.SettingFragmentPageActivity;
-import com.mob.pushsdk.MobPush;
-import com.mob.pushsdk.MobPushCallback;
 import com.mob.tools.utils.ResHelper;
 
 public class BasicSettingsFragment extends Fragment implements View.OnClickListener {
@@ -57,7 +57,7 @@ public class BasicSettingsFragment extends Fragment implements View.OnClickListe
 			case R.id.getRid:
 				int getRid = ResHelper.getStringRes(getActivity(), "get_rid");
 				showMessage(getRid);
-				MobPush.getRegistrationId(new MobPushCallback<String>() {
+				OHLPush.getRegistrationId(new OHLPushCallback<String>() {
 					@Override
 					public void onCallback(String s) {
 						showMessage(getRid, s);
@@ -67,7 +67,7 @@ public class BasicSettingsFragment extends Fragment implements View.OnClickListe
 			case R.id.getDeviceToken:
 				int getDeviceToken = ResHelper.getStringRes(getActivity(), "get_device_token");
 				showMessage(getDeviceToken);
-				MobPush.getDeviceToken(new MobPushCallback<String>() {
+				OHLPush.getDeviceToken(new OHLPushCallback<String>() {
 					@Override
 					public void onCallback(String s) {
 						showMessage(getDeviceToken, s);
@@ -77,7 +77,7 @@ public class BasicSettingsFragment extends Fragment implements View.OnClickListe
 			case R.id.check_tcp_btn:
 				int checkTcpStatus = ResHelper.getStringRes(getActivity(), "check_tcp_status");
 				showMessage(checkTcpStatus);
-				MobPush.checkTcpStatus(new MobPushCallback() {
+				OHLPush.checkTcpStatus(new OHLPushCallback() {
 					@Override
 					public void onCallback(Object o) {
 						showMessage(checkTcpStatus, String.valueOf(o));
@@ -87,7 +87,7 @@ public class BasicSettingsFragment extends Fragment implements View.OnClickListe
 			case R.id.isNotificationsEnabled:
 				int isNotificationsEnabled = ResHelper.getStringRes(getActivity(), "isNotificationsEnabled");
 				showMessage(isNotificationsEnabled);
-				MobPush.isNotificationsEnabled(new MobPushCallback<Boolean>() {
+				OHLPush.isNotificationsEnabled(new OHLPushCallback<Boolean>() {
 					@Override
 					public void onCallback(Boolean aBoolean) {
 						showMessage(isNotificationsEnabled, String.valueOf(aBoolean));
@@ -98,24 +98,24 @@ public class BasicSettingsFragment extends Fragment implements View.OnClickListe
 				String token = tokenEdt.getText().toString();
 				int set_Token = ResHelper.getStringRes(getActivity(), "set_Token");
 				showMessage(set_Token, "Token:" + token);
-				MobPush.setDeviceTokenByUser(token);
+				OHLPush.setDeviceTokenByUser(token);
 				break;
 			case R.id.set_channel_token:
 				String channel = channelEdt.getText().toString();
 				String channelToken = channelTokenEdt.getText().toString();
 				int setChannelToken = ResHelper.getStringRes(getActivity(), "set_channel_Token");
 				showMessage(setChannelToken, "Channel:" + channel + ",Token:" + channelToken);
-				MobPush.setDeviceTokenByUser(channel, channelToken);
+				OHLPush.setDeviceTokenByUser(channel, channelToken);
 				break;
 			case R.id.setSite_cn:
-				MobPush.setAppSiteName("");
-				int setSiteCn = ResHelper.getStringRes(getActivity(), "set_app_site_cn");
-				showMessage(setSiteCn, "成功");
+//				OHLPush.setAppSiteName("");
+//				int setSiteCn = ResHelper.getStringRes(getActivity(), "set_app_site_cn");
+//				showMessage(setSiteCn, "成功");
 				break;
 			case R.id.setSite_xjp:
-				MobPush.setAppSiteName(MobPush.SITE_SINGAPORE);
-				int setSiteXJP = ResHelper.getStringRes(getActivity(), "set_app_site_xjp");
-				showMessage(setSiteXJP, "成功");
+//				OHLPush.setAppSiteName(MobPush.SITE_SINGAPORE);
+//				int setSiteXJP = ResHelper.getStringRes(getActivity(), "set_app_site_xjp");
+//				showMessage(setSiteXJP, "成功");
 				break;
 		}
 	}

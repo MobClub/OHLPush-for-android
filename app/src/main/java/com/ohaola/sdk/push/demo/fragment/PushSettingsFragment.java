@@ -13,13 +13,13 @@ import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 
 
+import com.ohaola.sdk.push.OHLPush;
+import com.ohaola.sdk.push.OHLPushCallback;
+import com.ohaola.sdk.push.OHLPushLocalNotification;
+import com.ohaola.sdk.push.OHLPushResult;
 import com.ohaola.sdk.push.demo.R;
 import com.ohaola.sdk.push.demo.SettingFragmentPageActivity;
 import com.ohaola.sdk.push.demo.dialog.InputDialog;
-import com.mob.pushsdk.MobPush;
-import com.mob.pushsdk.MobPushCallback;
-import com.mob.pushsdk.MobPushLocalNotification;
-import com.mob.pushsdk.MobPushResult;
 import com.mob.tools.utils.ResHelper;
 
 public class PushSettingsFragment extends Fragment implements View.OnClickListener {
@@ -69,32 +69,32 @@ public class PushSettingsFragment extends Fragment implements View.OnClickListen
 	public void onClick(View v) {
 		switch (v.getId()) {
 			case R.id.setLargeIcon:
-				MobPush.setNotifyLargeIcon(R.mipmap.ic_launcher);
+				OHLPush.setNotifyLargeIcon(R.mipmap.ic_launcher);
 				showMessage(R.string.set_large_icon);
 
 				break;
 			case R.id.removeLargeIcon:
-				MobPush.setNotifyLargeIcon(-1);
+				OHLPush.setNotifyLargeIcon(-1);
 				showMessage(R.string.remove_large_icon);
 
 				break;
 			case R.id.setIcon:
-				MobPush.setNotifyIcon(R.raw.raw_img);
+				OHLPush.setNotifyIcon(R.raw.raw_img);
 				showMessage(R.string.setIcon);
 
 				break;
 			case R.id.removeIcon:
-				MobPush.setNotifyIcon(0);
+				OHLPush.setNotifyIcon(0);
 				showMessage(R.string.removeIcon);
 
 				break;
 			case R.id.hiddenNotification:
-				MobPush.setAppForegroundHiddenNotification(true);
+				OHLPush.setAppForegroundHiddenNotification(true);
 				showMessage(R.string.set_forground_hidden_notification);
 
 				break;
 			case R.id.showNotification:
-				MobPush.setAppForegroundHiddenNotification(false);
+				OHLPush.setAppForegroundHiddenNotification(false);
 				showMessage(R.string.set_forground_show_notification);
 
 				break;
@@ -111,7 +111,7 @@ public class PushSettingsFragment extends Fragment implements View.OnClickListen
 						String content = inputDialog.getEditText().getText().toString();
 						inputDialog.getTvTips().setVisibility(View.INVISIBLE);
 						showMessage(R.string.bind_mobile, String.valueOf(content));
-						MobPush.bindPhoneNum(content, new MobPushCallback<Boolean>() {
+						OHLPush.bindPhoneNum(content, new OHLPushCallback<Boolean>() {
 							@Override
 							public void onCallback(Boolean aBoolean) {
 								showMessage(R.string.bind_mobile, "绑定手机号:" + aBoolean);
@@ -123,7 +123,7 @@ public class PushSettingsFragment extends Fragment implements View.OnClickListen
 
 				break;
 			case R.id.getMobile:
-				MobPush.getPhoneNum(new MobPushCallback<String>() {
+				OHLPush.getPhoneNum(new OHLPushCallback<String>() {
 					@Override
 					public void onCallback(String data) {
 						showMessage(R.string.get_mobile, "手机号：" + data);
@@ -132,17 +132,17 @@ public class PushSettingsFragment extends Fragment implements View.OnClickListen
 
 				break;
 			case R.id.restartPush:
-				MobPush.restartPush();
+				OHLPush.restartPush();
 				showMessage(R.string.restart_push);
 
 				break;
 			case R.id.stopPush:
-				MobPush.stopPush();
+				OHLPush.stopPush();
 				showMessage(R.string.stop_push);
 
 				break;
 			case R.id.isStopPush:
-				MobPush.isPushStopped(new MobPushCallback<Boolean>() {
+				OHLPush.isPushStopped(new OHLPushCallback<Boolean>() {
 					@Override
 					public void onCallback(Boolean aBoolean) {
 						showMessage(R.string.is_stop_push, String.valueOf(aBoolean));
@@ -162,7 +162,7 @@ public class PushSettingsFragment extends Fragment implements View.OnClickListen
 					public void onClick(View v) {
 						String content = inputDialog1.getEditText().getText().toString();
 						if (!TextUtils.isEmpty(content)) {
-							MobPush.setAlias(content);
+							OHLPush.setAlias(content);
 							showMessage(R.string.set_alias, content);
 							inputDialog1.dismiss();
 						}
@@ -171,11 +171,11 @@ public class PushSettingsFragment extends Fragment implements View.OnClickListen
 
 				break;
 			case R.id.deleteAlias:
-				MobPush.deleteAlias();
+				OHLPush.deleteAlias();
 				showMessage(R.string.delete_alias);
 				break;
 			case R.id.getAlias:
-				MobPush.getAlias();
+				OHLPush.getAlias();
 				showMessage(R.string.get_alias);
 				break;
 			case R.id.addTags:
@@ -190,7 +190,7 @@ public class PushSettingsFragment extends Fragment implements View.OnClickListen
 					public void onClick(View v) {
 						String content = inputDialog2.getEditText().getText().toString();
 						if (!TextUtils.isEmpty(content)) {
-							MobPush.addTags(new String[]{content});
+							OHLPush.addTags(new String[]{content});
 							showMessage(R.string.add_tags, content);
 							inputDialog2.dismiss();
 						}
@@ -209,7 +209,7 @@ public class PushSettingsFragment extends Fragment implements View.OnClickListen
 					public void onClick(View v) {
 						String content = inputDialog3.getEditText().getText().toString();
 						if (!TextUtils.isEmpty(content)) {
-							MobPush.deleteTags(new String[]{content});
+							OHLPush.deleteTags(new String[]{content});
 							showMessage(R.string.add_tags, content);
 							inputDialog3.dismiss();
 						}
@@ -217,23 +217,23 @@ public class PushSettingsFragment extends Fragment implements View.OnClickListen
 				});
 				break;
 			case R.id.getTags:
-				MobPush.getTags();
+				OHLPush.getTags();
 				showMessage(R.string.get_tags);
 				break;
 			case R.id.clearTags:
-				MobPush.cleanTags();
+				OHLPush.cleanTags();
 				showMessage(R.string.clear_tags);
 				break;
 			case R.id.showBadge:
-				MobPush.setShowBadge(true);
+				OHLPush.setShowBadge(true);
 				showMessage(R.string.show_badge);
 				break;
 			case R.id.notShowBadge:
-				MobPush.setShowBadge(false);
+				OHLPush.setShowBadge(false);
 				showMessage(R.string.not_show_badge);
 				break;
 			case R.id.getShowBadge:
-				MobPush.getShowBadge(new MobPushCallback<Boolean>() {
+				OHLPush.getShowBadge(new OHLPushCallback<Boolean>() {
 					@Override
 					public void onCallback(Boolean data) {
 						showMessage(R.string.get_show_badge, "角标状态：" + data);
@@ -248,7 +248,7 @@ public class PushSettingsFragment extends Fragment implements View.OnClickListen
 					e.printStackTrace();
 				}
 				if (badge >= 0) {
-					MobPush.setBadgeCounts(badge);
+					OHLPush.setBadgeCounts(badge);
 					showMessage(R.string.set_badge, "设置角标数：" + badge);
 				} else {
 					showMessage(R.string.set_badge, "请正确设置角标数！！！");
@@ -267,13 +267,13 @@ public class PushSettingsFragment extends Fragment implements View.OnClickListen
 					public void onClick(View v) {
 						String content = inputDialog4.getEditText().getText().toString();
 						if (!TextUtils.isEmpty(content)) {
-							MobPushLocalNotification localNotification = new MobPushLocalNotification();
+							OHLPushLocalNotification localNotification = new OHLPushLocalNotification();
 							localNotification.setNotificationId(Integer.valueOf(content));
 							localNotification.setContent("本地推送通知内容，notificationId：" + content);
 							localNotification.setTitle("本地推送通知标题");
-							MobPush.sendLocalNotification(localNotification, new MobPushCallback<MobPushResult>() {
+							OHLPush.sendLocalNotification(localNotification, new OHLPushCallback<OHLPushResult>() {
 								@Override
-								public void onCallback(MobPushResult data) {
+								public void onCallback(OHLPushResult data) {
 									showMessage(R.string.send_local, data != null && data.code == 0 ? "成功" : data.msg);
 								}
 							});
@@ -296,7 +296,7 @@ public class PushSettingsFragment extends Fragment implements View.OnClickListen
 						String content = inputDialog5.getEditText().getText().toString();
 						if (!TextUtils.isEmpty(content)) {
 //
-							MobPush.removeLocalNotification(Integer.valueOf(content), new MobPushCallback<Boolean>() {
+							OHLPush.removeLocalNotification(Integer.valueOf(content), new OHLPushCallback<Boolean>() {
 								@Override
 								public void onCallback(Boolean data) {
 									showMessage(R.string.remove_local, String.valueOf(data));
@@ -309,7 +309,7 @@ public class PushSettingsFragment extends Fragment implements View.OnClickListen
 
 				break;
 			case R.id.btnClearLocal:
-				MobPush.clearLocalNotifications(new MobPushCallback<Boolean>() {
+				OHLPush.clearLocalNotifications(new OHLPushCallback<Boolean>() {
 					@Override
 					public void onCallback(Boolean data) {
 						showMessage(R.string.clear_local, "清除本地通知:" + data);
@@ -317,19 +317,19 @@ public class PushSettingsFragment extends Fragment implements View.OnClickListen
 				});
 				break;
 			case R.id.btnClearAll: {
-				MobPush.clearAllNotification();
+				OHLPush.clearAllNotification();
 				showMessage(R.string.clear_all);
 			}
 			break;
 			case R.id.btnClearBadge: {
-				MobPush.setBadgeCounts(0);
+				OHLPush.setBadgeCounts(0);
 				showMessage(R.string.clear_badge);
 			}
 			break;
 			case R.id.setLanguage:
 				String language = languageEdt.getText().toString();
 				showMessage(R.string.set_language, "language:" + language);
-				MobPush.setUserLanguage(language);
+				OHLPush.setUserLanguage(language);
 			break;
 
 		}

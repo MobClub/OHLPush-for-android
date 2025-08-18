@@ -17,14 +17,13 @@ import android.widget.Toast;
 
 import com.mob.MobSDK;
 import com.mob.OperationCallback;
+import com.ohaola.sdk.push.OHLPush;
+import com.ohaola.sdk.push.OHLPushCallback;
+import com.ohaola.sdk.push.OHLPushLocalNotification;
+import com.ohaola.sdk.push.OHLPushResult;
 import com.ohaola.sdk.push.demo.dialog.DialogShell;
 import com.ohaola.sdk.push.demo.dialog.InputDialog;
 import com.ohaola.sdk.push.demo.dialog.InputParamsDialog;
-import com.mob.pushsdk.MobPush;
-import com.mob.pushsdk.MobPushCallback;
-import com.mob.pushsdk.MobPushGeofence;
-import com.mob.pushsdk.MobPushLocalNotification;
-import com.mob.pushsdk.MobPushResult;
 import com.mob.tools.FakeActivity;
 import com.mob.tools.utils.HashonHelper;
 
@@ -40,7 +39,7 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
     private Button setAlias, deleteAlias, getAlias, addTags, deleteTags, getTags, clearTags,
             btnSendLocal, btnRemoveLocal, btnClearLocal, btnClearAll, btnClearBadge;
     private Button stopPush, restartPush, setLargeIcon, removeLargeIcon, setPolicyTrue, localGone, setPolicyFalse,isStopPush;
-    private MobPushCallback<Boolean> callback;
+    private OHLPushCallback<Boolean> callback;
     private EditText notificationChannelIdEdt;
     private EditText notificationChannelNameEdt;
     private EditText notificationChannelImportanceEdt;
@@ -149,26 +148,26 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
         singleExecutor.execute(new Runnable() {
             @Override
             public void run() {
-                MobPush.isControlSCA(new MobPushCallback<Boolean>() {
+                OHLPush.isControlSCA(new OHLPushCallback<Boolean>() {
                     @Override
                     public void onCallback(Boolean data) {
                         strengthenConnectAbilityCb.setChecked(data);
                     }
                 });
-//                boolean controlSCA = MobPush.isControlSCA();
+//                boolean controlSCA = OHLPush.isControlSCA();
 //                strengthenConnectAbilityCb.setChecked(controlSCA);
             }
         });
         singleExecutor.execute(new Runnable() {
             @Override
             public void run() {
-                MobPush.getNotificationMaxCount(new MobPushCallback<Integer>() {
+                OHLPush.getNotificationMaxCount(new OHLPushCallback<Integer>() {
                     @Override
                     public void onCallback(Integer data) {
                         maxNotificationCountEdt.setText(data + "");
                     }
                 });
-//                final int count=MobPush.getNotificationMaxCount();
+//                final int count=OHLPush.getNotificationMaxCount();
 //                runOnUIThread(new Runnable() {
 //                    @Override
 //                    public void run() {
@@ -181,7 +180,7 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                                    @Override
                                    public void run() {
                                        final StringBuffer buffer = new StringBuffer();
-                                       MobPush.getCareTopEvents(new MobPushCallback<int[]>() {
+                                       OHLPush.getCareTopEvents(new OHLPushCallback<int[]>() {
                                            @Override
                                            public void onCallback(int[] events) {
                                                for (int i = 0; i < events.length; i++) {
@@ -192,7 +191,7 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                                                }
                                            }
                                        });
-//                                       int[] events = MobPush.getCareTopEvents();
+//                                       int[] events = OHLPush.getCareTopEvents();
 //                                       for (int i = 0; i < events.length; i++) {
 //                                           buffer.append(events[i]);
 //                                           if (i != events.length - 1) {
@@ -256,23 +255,23 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
         setMaxNotificationCountBtn.setOnClickListener(this);
         setCareTopEventBtn.setOnClickListener(this);
         startTestMdcBtn.setOnClickListener(this);
-        MobPush.getNotificationGroupEnable(new MobPushCallback<Boolean>() {
+        OHLPush.getNotificationGroupEnable(new OHLPushCallback<Boolean>() {
             @Override
             public void onCallback(Boolean data) {
                 notification_group_cb.setChecked(data);
             }
         });
-//        notification_group_cb.setChecked(MobPush.getNotificationGroupEnable());
+//        notification_group_cb.setChecked(OHLPush.getNotificationGroupEnable());
         notification_group_cb.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                MobPush.setNotificationGroupEnable(notification_group_cb.isChecked());
+                OHLPush.setNotificationGroupEnable(notification_group_cb.isChecked());
             }
         });
     }
 
     private void initData() {
-        callback = new MobPushCallback<Boolean>() {
+        callback = new OHLPushCallback<Boolean>() {
             @Override
             public void onCallback(Boolean data) {
                 if (data != null && data) {
@@ -293,15 +292,15 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                 break;
 
             case R.id.localGone:
-                MobPush.isLocalNotifyExpiredGone(new MobPushCallback<Boolean>() {
+                OHLPush.isLocalNotifyExpiredGone(new OHLPushCallback<Boolean>() {
                     @Override
                     public void onCallback(Boolean data) {
-                        MobPush.setLocalNotifyExpiredGone(!data);
+                        OHLPush.setLocalNotifyExpiredGone(!data);
                         Toast.makeText(MobSDK.getContext(), "是否处理本地过期通知：" + !data, Toast.LENGTH_LONG).show();
                     }
                 });
-//                boolean localNotifyExpiredGone = MobPush.isLocalNotifyExpiredGone();
-//                MobPush.setLocalNotifyExpiredGone(!localNotifyExpiredGone);
+//                boolean localNotifyExpiredGone = OHLPush.isLocalNotifyExpiredGone();
+//                OHLPush.setLocalNotifyExpiredGone(!localNotifyExpiredGone);
 //                Toast.makeText(MobSDK.getContext(), "是否处理本地过期通知：" + !localNotifyExpiredGone, Toast.LENGTH_LONG).show();
                 break;
 
@@ -311,13 +310,13 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                 MobSDK.submitPolicyGrantResult(true, new OperationCallback<Void>() {
                     @Override
                     public void onComplete(Void aVoid) {
-                        MobPush.initMobPush();
-                        Log.d("Mobpush", "submitPolicyGrantResult  onComplete");
+                        OHLPush.initOHLPush();
+                        Log.d("OHLPush", "submitPolicyGrantResult  onComplete");
                     }
 
                     @Override
                     public void onFailure(Throwable throwable) {
-                        Log.d("Mobpush", "submitPolicyGrantResult  onFailure");
+                        Log.d("OHLPush", "submitPolicyGrantResult  onFailure");
                     }
                 });
                 break;
@@ -327,26 +326,26 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                 MobSDK.submitPolicyGrantResult(false, new OperationCallback<Void>() {
                     @Override
                     public void onComplete(Void aVoid) {
-                        MobPush.initMobPush();
-                        Log.d("Mobpush", "submitPolicyGrantResult  onComplete");
+                        OHLPush.initOHLPush();
+                        Log.d("OHLPush", "submitPolicyGrantResult  onComplete");
                     }
 
                     @Override
                     public void onFailure(Throwable throwable) {
-                        Log.d("Mobpush", "submitPolicyGrantResult  onFailure");
+                        Log.d("OHLPush", "submitPolicyGrantResult  onFailure");
                     }
                 });
                 break;
             case R.id.removeLargeIcon:
-                MobPush.setNotifyLargeIcon(-1);
+                OHLPush.setNotifyLargeIcon(-1);
                 Toast.makeText(MobSDK.getContext(), "去除图标成功", Toast.LENGTH_LONG).show();
                 break;
             case R.id.setLargeIcon:
-                MobPush.setNotifyLargeIcon(R.mipmap.ic_launcher);
+                OHLPush.setNotifyLargeIcon(R.mipmap.ic_launcher);
                 Toast.makeText(MobSDK.getContext(), "设置图标成功", Toast.LENGTH_LONG).show();
                 break;
             case R.id.getRid:
-                MobPush.getRegistrationId(new MobPushCallback<String>() {
+                OHLPush.getRegistrationId(new OHLPushCallback<String>() {
                     @Override
                     public void onCallback(String data) {
                         Toast.makeText(MobSDK.getContext(), "rid:\n" + data, Toast.LENGTH_LONG).show();
@@ -354,7 +353,7 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                 });
                 break;
             case R.id.getDeviceToken:
-                MobPush.getDeviceToken(new MobPushCallback<String>() {
+                OHLPush.getDeviceToken(new OHLPushCallback<String>() {
                     @Override
                     public void onCallback(final String data) {
                         v.post(new Runnable() {
@@ -367,11 +366,11 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                 });
                 break;
             case R.id.hiddenNotification:
-                MobPush.setAppForegroundHiddenNotification(true);
+                OHLPush.setAppForegroundHiddenNotification(true);
                 new DialogShell(getContext()).autoDismissDialog(R.string.set_forground_hidden_notification, null, 2);
                 break;
             case R.id.showNotification:
-                MobPush.setAppForegroundHiddenNotification(false);
+                OHLPush.setAppForegroundHiddenNotification(false);
                 new DialogShell(getContext()).autoDismissDialog(R.string.set_forground_show_notification, null, 2);
                 break;
             case R.id.bindMobile:
@@ -386,14 +385,14 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                     public void onClick(View v) {
                         String content = inputDialog.getEditText().getText().toString();
                         inputDialog.getTvTips().setVisibility(View.INVISIBLE);
-                        MobPush.bindPhoneNum(content, callback);
+                        OHLPush.bindPhoneNum(content, callback);
                         inputDialog.dismiss();
                     }
                 });
                 break;
 
             case R.id.getMobile:
-                MobPush.getPhoneNum(new MobPushCallback<String>() {
+                OHLPush.getPhoneNum(new OHLPushCallback<String>() {
                     @Override
                     public void onCallback(String data) {
                         Toast.makeText(MobSDK.getContext(), "手机号\n" + data, Toast.LENGTH_LONG).show();
@@ -412,17 +411,17 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                     public void onClick(View v) {
                         String content = inputDialog1.getEditText().getText().toString();
                         if (!TextUtils.isEmpty(content)) {
-                            MobPush.setAlias(content);
+                            OHLPush.setAlias(content);
                             inputDialog1.dismiss();
                         }
                     }
                 });
                 break;
             case R.id.deleteAlias:
-                MobPush.deleteAlias();
+                OHLPush.deleteAlias();
                 break;
             case R.id.getAlias:
-                MobPush.getAlias();
+                OHLPush.getAlias();
                 break;
             case R.id.addTags:
                 final InputDialog inputDialog2 = new InputDialog(activity);
@@ -436,7 +435,7 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                     public void onClick(View v) {
                         String content = inputDialog2.getEditText().getText().toString();
                         if (!TextUtils.isEmpty(content)) {
-                            MobPush.addTags(new String[]{content});
+                            OHLPush.addTags(new String[]{content});
                             inputDialog2.dismiss();
                         }
                     }
@@ -454,37 +453,37 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                     public void onClick(View v) {
                         String content = inputDialog3.getEditText().getText().toString();
                         if (!TextUtils.isEmpty(content)) {
-                            MobPush.deleteTags(new String[]{content});
+                            OHLPush.deleteTags(new String[]{content});
                             inputDialog3.dismiss();
                         }
                     }
                 });
                 break;
             case R.id.getTags:
-                MobPush.getTags();
+                OHLPush.getTags();
                 break;
             case R.id.clearTags:
-                MobPush.cleanTags();
+                OHLPush.cleanTags();
                 break;
             case R.id.showBadge:
                 System.out.println(">>>>>>>>>>>>>>>>>>>>true");
-                MobPush.setShowBadge(true);
+                OHLPush.setShowBadge(true);
                 Toast.makeText(MobSDK.getContext(), "显示角标", Toast.LENGTH_LONG).show();
                 break;
             case R.id.notShowBadge:
                 System.out.println(">>>>>>>>>>>>>>>>>>>>false");
-                MobPush.setShowBadge(false);
+                OHLPush.setShowBadge(false);
                 Toast.makeText(MobSDK.getContext(), "关闭角标", Toast.LENGTH_LONG).show();
                 break;
             case R.id.getShowBadge:
-                MobPush.getShowBadge(new MobPushCallback<Boolean>() {
+                OHLPush.getShowBadge(new OHLPushCallback<Boolean>() {
                     @Override
                     public void onCallback(Boolean data) {
                         System.out.println(">>>>>>>>>>>>>>>>>>>>getShowBadge:" + data);
                         Toast.makeText(MobSDK.getContext(), "角标状态：\n" + data, Toast.LENGTH_LONG).show();
                     }
                 });
-//                boolean data = MobPush.getShowBadge();
+//                boolean data = OHLPush.getShowBadge();
 //                System.out.println(">>>>>>>>>>>>>>>>>>>>getShowBadge:" + data);
 //                Toast.makeText(MobSDK.getContext(), "角标状态：\n" + data, Toast.LENGTH_LONG).show();
                 break;
@@ -500,13 +499,13 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                     public void onClick(View v) {
                         String content = inputDialog4.getEditText().getText().toString();
                         if (!TextUtils.isEmpty(content)) {
-                            MobPushLocalNotification localNotification = new MobPushLocalNotification();
+                            OHLPushLocalNotification localNotification = new OHLPushLocalNotification();
                             localNotification.setNotificationId(Integer.valueOf(content));
                             localNotification.setContent("本地推送通知内容，notificationId：" + content);
                             localNotification.setTitle("本地推送通知标题");
-                            MobPush.sendLocalNotification(localNotification, new MobPushCallback<MobPushResult>() {
+                            OHLPush.sendLocalNotification(localNotification, new OHLPushCallback<OHLPushResult>() {
                                 @Override
-                                public void onCallback(MobPushResult data) {
+                                public void onCallback(OHLPushResult data) {
                                     Toast.makeText(activity, data != null && data.code == 0 ? "成功" : data.msg, Toast.LENGTH_SHORT).show();
                                 }
                             });
@@ -527,8 +526,8 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                     public void onClick(View v) {
                         String content = inputDialog5.getEditText().getText().toString();
                         if (!TextUtils.isEmpty(content)) {
-//                            MobPush.removeLocalNotification(Integer.valueOf(content));
-                            MobPush.removeLocalNotification(Integer.valueOf(content), new MobPushCallback<Boolean>() {
+//                            OHLPush.removeLocalNotification(Integer.valueOf(content));
+                            OHLPush.removeLocalNotification(Integer.valueOf(content), new OHLPushCallback<Boolean>() {
                                 @Override
                                 public void onCallback(Boolean data) {
                                     Toast.makeText(activity, "removeLocalNotification:" + data, Toast.LENGTH_SHORT).show();
@@ -540,8 +539,8 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                 });
                 break;
             case R.id.btnClearLocal:
-//                MobPush.clearLocalNotifications();
-                MobPush.clearLocalNotifications(new MobPushCallback<Boolean>() {
+//                OHLPush.clearLocalNotifications();
+                OHLPush.clearLocalNotifications(new OHLPushCallback<Boolean>() {
                     @Override
                     public void onCallback(Boolean data) {
                         Toast.makeText(MobSDK.getContext(), "清除本地通知:" + data, Toast.LENGTH_LONG).show();
@@ -549,23 +548,23 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                 });
                 break;
             case R.id.btnClearAll:
-                MobPush.clearAllNotification();
+                OHLPush.clearAllNotification();
                 Toast.makeText(MobSDK.getContext(), "清除所有通知", Toast.LENGTH_LONG).show();
                 break;
             case R.id.btnClearBadge:
-                MobPush.setBadgeCounts(0);
+                OHLPush.setBadgeCounts(0);
                 Toast.makeText(MobSDK.getContext(), "清除所有角标", Toast.LENGTH_LONG).show();
                 break;
             case R.id.restartPush:
-                MobPush.restartPush();
+                OHLPush.restartPush();
                 Toast.makeText(MobSDK.getContext(), "启动push", Toast.LENGTH_LONG).show();
                 break;
             case R.id.stopPush:
-                MobPush.stopPush();
+                OHLPush.stopPush();
                 Toast.makeText(MobSDK.getContext(), "关闭push", Toast.LENGTH_LONG).show();
                 break;
             case R.id.isStopPush:
-                MobPush.isPushStopped(new MobPushCallback<Boolean>() {
+                OHLPush.isPushStopped(new OHLPushCallback<Boolean>() {
                     @Override
                     public void onCallback(Boolean data) {
                         Toast.makeText(MobSDK.getContext(), "是否关闭push" + data, Toast.LENGTH_LONG).show();
@@ -611,7 +610,7 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
             break;
             case R.id.check_tcp_btn:
                 checkTcpStatus.setText(getContext().getString(R.string.check_tcp_status));
-                MobPush.checkTcpStatus(new MobPushCallback<Boolean>() {
+                OHLPush.checkTcpStatus(new OHLPushCallback<Boolean>() {
                     @Override
                     public void onCallback(final Boolean data) {
                         runOnUIThread(new Runnable() {
@@ -624,10 +623,10 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                 });
                 break;
             case R.id.start_monitor_btn:
-                MobPush.startNotificationMonitor();
+                OHLPush.startNotificationMonitor();
                 break;
             case R.id.stop_monitor_btn:
-                MobPush.stopNotificationMonitor();
+                OHLPush.stopNotificationMonitor();
                 break;
             case R.id.setBadge: {
                 int badge = -1;
@@ -637,7 +636,7 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                     e.printStackTrace();
                 }
                 if (badge >= 0) {
-                    MobPush.setBadgeCounts(badge);
+                    OHLPush.setBadgeCounts(badge);
                     Toast.makeText(MobSDK.getContext(), "已调用设置角标", Toast.LENGTH_LONG).show();
                 } else {
                     Toast.makeText(MobSDK.getContext(), "请正确设置角标数！！！", Toast.LENGTH_LONG).show();
@@ -662,7 +661,7 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                     if (count <= 0) {
                         return;
                     }
-                    MobPush.setNotificationMaxCount(count);
+                    OHLPush.setNotificationMaxCount(count);
                     Toast.makeText(MobSDK.getContext(), "已设置最多显示通知数" + count, Toast.LENGTH_LONG).show();
                     break;
                 } catch (Exception e) {
@@ -686,18 +685,18 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                             e.printStackTrace();
                         }
                     }
-                    MobPush.setCareTopEvents(events);
+                    OHLPush.setCareTopEvents(events);
                 }
                 break;
             case R.id.strengthenConnectAbility_cb:
-                MobPush.controlSCA(strengthenConnectAbilityCb.isChecked());
+                OHLPush.controlSCA(strengthenConnectAbilityCb.isChecked());
                 Toast.makeText(MobSDK.getContext(), "已设置是否强化网络监听为"+strengthenConnectAbilityCb.isChecked(), Toast.LENGTH_LONG).show();
                 break;
             case R.id.kill_Process:
                 System.exit(0);
                 break;
             case R.id.isNotificationsEnabled:
-                MobPush.isNotificationsEnabled(new MobPushCallback<Boolean>() {
+                OHLPush.isNotificationsEnabled(new OHLPushCallback<Boolean>() {
                     @Override
                     public void onCallback(Boolean data) {
                         Toast.makeText(MobSDK.getContext(), "通知权限是否开启:" + data, Toast.LENGTH_SHORT).show();
@@ -705,105 +704,105 @@ public class PageSetting extends FakeActivity implements View.OnClickListener {
                 });
                 break;
             case R.id.bind_custom_kv:
-                InputParamsDialog bindDialog = new InputParamsDialog(activity);
-                bindDialog.setDialogTitle(R.string.update_custom_key);
-                bindDialog.setDialogLeftBtn(R.string.input_cancel);
-                bindDialog.setDialogRightBtn(R.string.input_ok);
-                bindDialog.show();
-                bindDialog.getKeyEditText().setHint(R.string.custom_key);
-                bindDialog.getValueEditText().setHint(R.string.custom_value);
-                bindDialog.getKeyEditText().setInputType(EditorInfo.TYPE_CLASS_TEXT);
-                bindDialog.getValueEditText().setInputType(EditorInfo.TYPE_CLASS_TEXT);
-                bindDialog.getRightBtn().setOnClickListener(new View.OnClickListener() {
-                    @Override
-                    public void onClick(View v) {
-                        String[] customK = bindDialog.getKeyEditText().getText().toString().split(",");
-                        String[] customV = bindDialog.getValueEditText().getText().toString().split(",");
-                        int count = Math.min(customK.length, customV.length);
-                        Map<String, String> map = new HashMap<>();
-                        for (int i = 0; i < count; i++) {
-                            map.put(customK[i], customV[i]);
-                        }
-                        MobPush.bindPersonalizedParams(map, new MobPushCallback<MobPushResult>() {
-                            @Override
-                            public void onCallback(MobPushResult data) {
-                                Toast.makeText(MobSDK.getContext(), "更新参数含义返回结果:" + HashonHelper.fromObject(data), Toast.LENGTH_SHORT).show();
-                            }
-                        });
-                        bindDialog.dismiss();
-                    }
-                });
+//                InputParamsDialog bindDialog = new InputParamsDialog(activity);
+//                bindDialog.setDialogTitle(R.string.update_custom_key);
+//                bindDialog.setDialogLeftBtn(R.string.input_cancel);
+//                bindDialog.setDialogRightBtn(R.string.input_ok);
+//                bindDialog.show();
+//                bindDialog.getKeyEditText().setHint(R.string.custom_key);
+//                bindDialog.getValueEditText().setHint(R.string.custom_value);
+//                bindDialog.getKeyEditText().setInputType(EditorInfo.TYPE_CLASS_TEXT);
+//                bindDialog.getValueEditText().setInputType(EditorInfo.TYPE_CLASS_TEXT);
+//                bindDialog.getRightBtn().setOnClickListener(new View.OnClickListener() {
+//                    @Override
+//                    public void onClick(View v) {
+//                        String[] customK = bindDialog.getKeyEditText().getText().toString().split(",");
+//                        String[] customV = bindDialog.getValueEditText().getText().toString().split(",");
+//                        int count = Math.min(customK.length, customV.length);
+//                        Map<String, String> map = new HashMap<>();
+//                        for (int i = 0; i < count; i++) {
+//                            map.put(customK[i], customV[i]);
+//                        }
+//                        OHLPush.bindPersonalizedParams(map, new OHLPushCallback<OHLPushResult>() {
+//                            @Override
+//                            public void onCallback(OHLPushResult data) {
+//                                Toast.makeText(MobSDK.getContext(), "更新参数含义返回结果:" + HashonHelper.fromObject(data), Toast.LENGTH_SHORT).show();
+//                            }
+//                        });
+//                        bindDialog.dismiss();
+//                    }
+//                });
                 break;
             case R.id.unbind_custom_kv:
-                InputDialog unbindDialog = new InputDialog(activity);
-                unbindDialog.setDialogTitle(R.string.update_custom_key);
-                unbindDialog.setDialogLeftBtn(R.string.input_cancel);
-                unbindDialog.setDialogRightBtn(R.string.input_ok);
-                unbindDialog.show();
-                unbindDialog.getEditText().setHint(R.string.custom_key);
-                unbindDialog.getEditText().setInputType(EditorInfo.TYPE_CLASS_TEXT);
-                unbindDialog.getRightBtn().setOnClickListener(new View.OnClickListener() {
-                    @Override
-                    public void onClick(View v) {
-                        String[] unBindCustomK = unbindDialog.getEditText().getText().toString().split(",");
-                        MobPush.unBindPersonalizedParams(unBindCustomK, new MobPushCallback<MobPushResult>() {
-                            @Override
-                            public void onCallback(MobPushResult data) {
-                                Toast.makeText(MobSDK.getContext(), "删除参数含义返回结果:" + HashonHelper.fromObject(data), Toast.LENGTH_SHORT).show();
-                            }
-                        });
-                        unbindDialog.dismiss();
-                    }
-                });
-                break;
+//                InputDialog unbindDialog = new InputDialog(activity);
+//                unbindDialog.setDialogTitle(R.string.update_custom_key);
+//                unbindDialog.setDialogLeftBtn(R.string.input_cancel);
+//                unbindDialog.setDialogRightBtn(R.string.input_ok);
+//                unbindDialog.show();
+//                unbindDialog.getEditText().setHint(R.string.custom_key);
+//                unbindDialog.getEditText().setInputType(EditorInfo.TYPE_CLASS_TEXT);
+//                unbindDialog.getRightBtn().setOnClickListener(new View.OnClickListener() {
+//                    @Override
+//                    public void onClick(View v) {
+//                        String[] unBindCustomK = unbindDialog.getEditText().getText().toString().split(",");
+//                        OHLPush.unBindPersonalizedParams(unBindCustomK, new OHLPushCallback<OHLPushResult>() {
+//                            @Override
+//                            public void onCallback(OHLPushResult data) {
+//                                Toast.makeText(MobSDK.getContext(), "删除参数含义返回结果:" + HashonHelper.fromObject(data), Toast.LENGTH_SHORT).show();
+//                            }
+//                        });
+//                        unbindDialog.dismiss();
+//                    }
+//                });
+//                break;
             case R.id.delete_all_custom_key:
-                MobPush.clearPersonalizedParams(new MobPushCallback<MobPushResult>() {
-                    @Override
-                    public void onCallback(MobPushResult data) {
-                        Toast.makeText(MobSDK.getContext(), "清空所有参数含义返回结果:" + HashonHelper.fromObject(data), Toast.LENGTH_SHORT).show();
-                    }
-                });
+//                OHLPush.clearPersonalizedParams(new OHLPushCallback<OHLPushResult>() {
+//                    @Override
+//                    public void onCallback(OHLPushResult data) {
+//                        Toast.makeText(MobSDK.getContext(), "清空所有参数含义返回结果:" + HashonHelper.fromObject(data), Toast.LENGTH_SHORT).show();
+//                    }
+//                });
                 break;
             case R.id.setToken:
                 EditText tokenEdt = findViewById(R.id.tokenEdt);
                 String token = tokenEdt.getText().toString();
-                MobPush.setDeviceTokenByUser(token);
+                OHLPush.setDeviceTokenByUser(token);
                 break;
             case R.id.set_channel_token:
                 EditText channelEdt = findViewById(R.id.channelEdt);
                 EditText channelTokenEdt = findViewById(R.id.channel_tokenEdt);
                 String channel = channelEdt.getText().toString();
                 String channelToken = channelTokenEdt.getText().toString();
-                MobPush.setDeviceTokenByUser(channel, channelToken);
+                OHLPush.setDeviceTokenByUser(channel, channelToken);
                 break;
             case R.id.but_gf_open:
-                MobPush.setGeofenceStatus(true);
+//                OHLPush.setGeofenceStatus(true);
                 break;
             case R.id.but_gf_close:
-                MobPush.setGeofenceStatus(false);
+//                OHLPush.setGeofenceStatus(false);
                 break;
             case R.id.but_gf_get:
-                MobPush.getGeofenceStatus(new MobPushCallback<Boolean>() {
-                    @Override
-                    public void onCallback(Boolean aBoolean) {
-                        Toast.makeText(activity, "GeofenceStatus:" + aBoolean, Toast.LENGTH_SHORT).show();
-                    }
-                });
+//                OHLPush.getGeofenceStatus(new OHLPushCallback<Boolean>() {
+//                    @Override
+//                    public void onCallback(Boolean aBoolean) {
+//                        Toast.makeText(activity, "GeofenceStatus:" + aBoolean, Toast.LENGTH_SHORT).show();
+//                    }
+//                });
                 break;
             case R.id.but_delete_gf_id:
-                EditText deleteGfidEdt = findViewById(R.id.delete_gf_id);
-                String id = deleteGfidEdt.getText().toString();
-                if (!TextUtils.isEmpty(id)){
-                    MobPush.deleteGeofence(id);
-                }else {
-                    Toast.makeText(activity, "围栏id为空", Toast.LENGTH_SHORT).show();
-                }
+//                EditText deleteGfidEdt = findViewById(R.id.delete_gf_id);
+//                String id = deleteGfidEdt.getText().toString();
+//                if (!TextUtils.isEmpty(id)){
+//                    OHLPush.deleteGeofence(id);
+//                }else {
+//                    Toast.makeText(activity, "围栏id为空", Toast.LENGTH_SHORT).show();
+//                }
                 break;
             case R.id.setIcon:
-                MobPush.setNotifyIcon(R.raw.raw_img);
+                OHLPush.setNotifyIcon(R.raw.raw_img);
                 break;
             case R.id.removeIcon:
-                MobPush.setNotifyIcon(0);
+                OHLPush.setNotifyIcon(0);
                 break;
         }
     }

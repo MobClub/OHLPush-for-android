@@ -10,10 +10,10 @@ import android.widget.EditText;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import com.ohaola.sdk.push.OHLPushCallback;
 import com.ohaola.sdk.push.demo.dialog.DialogShell;
 import com.ohaola.sdk.push.demo.req.SimulateRequest;
 import com.ohaola.sdk.push.demo.utils.NetWorkHelper;
-import com.mob.pushsdk.MobPushCallback;
 import com.mob.tools.FakeActivity;
 
 public class PageNotify extends FakeActivity implements View.OnClickListener {
@@ -59,7 +59,7 @@ public class PageNotify extends FakeActivity implements View.OnClickListener {
 					Toast.makeText(getContext(), R.string.toast_input_not_allowed_null, Toast.LENGTH_SHORT).show();
 					return;
 				}
-				SimulateRequest.sendPush(1, content, 0, null, soundName, new MobPushCallback<Boolean>() {
+				SimulateRequest.sendPush(1, content, 0, null, soundName, new OHLPushCallback<Boolean>() {
 					public void onCallback(Boolean result) {
 						if (result) {
 							new DialogShell(getContext()).autoDismissDialog(R.string.toast_notify, null, 2);

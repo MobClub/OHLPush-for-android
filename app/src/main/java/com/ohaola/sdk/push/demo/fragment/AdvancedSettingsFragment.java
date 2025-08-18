@@ -18,13 +18,12 @@ import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 
 import com.mob.MobSDK;
+import com.ohaola.sdk.push.OHLPush;
+import com.ohaola.sdk.push.OHLPushCallback;
 import com.ohaola.sdk.push.demo.R;
 import com.ohaola.sdk.push.demo.SettingFragmentPageActivity;
 import com.ohaola.sdk.push.demo.dialog.InputDialog;
 import com.ohaola.sdk.push.demo.dialog.InputParamsDialog;
-import com.mob.pushsdk.MobPush;
-import com.mob.pushsdk.MobPushCallback;
-import com.mob.pushsdk.MobPushResult;
 import com.mob.tools.utils.HashonHelper;
 
 import java.util.HashMap;
@@ -64,7 +63,7 @@ public class AdvancedSettingsFragment extends Fragment implements View.OnClickLi
 		maxNotificationCountEdt = view.findViewById(R.id.maxNotificationCountEdt);
 		careTopEventEdt = view.findViewById(R.id.careTopEventEdt);
 		notification_group_cb = view.findViewById(R.id.notification_group_cb);
-		MobPush.getNotificationGroupEnable(new MobPushCallback<Boolean>() {
+		OHLPush.getNotificationGroupEnable(new OHLPushCallback<Boolean>() {
 			@Override
 			public void onCallback(Boolean data) {
 				notification_group_cb.setChecked(data);
@@ -74,12 +73,12 @@ public class AdvancedSettingsFragment extends Fragment implements View.OnClickLi
 			@Override
 			public void onClick(View v) {
 				boolean checked = notification_group_cb.isChecked();
-				MobPush.setNotificationGroupEnable(checked);
+				OHLPush.setNotificationGroupEnable(checked);
 				showMessage(R.string.hint_notification_group, "是否设置notification group属性：" + checked);
 			}
 		});
 		strengthenConnectAbilityCb = view.findViewById(R.id.strengthenConnectAbility_cb);
-		MobPush.isControlSCA(new MobPushCallback<Boolean>() {
+		OHLPush.isControlSCA(new OHLPushCallback<Boolean>() {
 			@Override
 			public void onCallback(Boolean data) {
 				strengthenConnectAbilityCb.setChecked(data);
@@ -93,8 +92,8 @@ public class AdvancedSettingsFragment extends Fragment implements View.OnClickLi
 	public void onClick(View v) {
 		switch (v.getId()) {
 			case R.id.localGone:
-				boolean gone = MobPush.isLocalNotifyExpiredGone();
-				MobPush.setLocalNotifyExpiredGone(!gone);
+				boolean gone = OHLPush.isLocalNotifyExpiredGone();
+				OHLPush.setLocalNotifyExpiredGone(!gone);
 				showMessage(R.string.localGone, "是否处理本地过期通知：" + !gone);
 				break;
 			case R.id.create_notification_channel_btn:
@@ -136,12 +135,12 @@ public class AdvancedSettingsFragment extends Fragment implements View.OnClickLi
 				break;
 			case R.id.start_monitor_btn:
 				//开始监控
-				MobPush.startNotificationMonitor();
+				OHLPush.startNotificationMonitor();
 				showMessage(R.string.start_monitor);
 				break;
 			case R.id.stop_monitor_btn:
 				//停止监控
-				MobPush.stopNotificationMonitor();
+				OHLPush.stopNotificationMonitor();
 				showMessage(R.string.stop_monitor);
 				break;
 			case R.id.setMaxNotificationCount:
@@ -150,7 +149,7 @@ public class AdvancedSettingsFragment extends Fragment implements View.OnClickLi
 					if (count <= 0) {
 						return;
 					}
-					MobPush.setNotificationMaxCount(count);
+					OHLPush.setNotificationMaxCount(count);
 					showMessage(R.string.max_notification_count, "已设置最多显示通知数");
 					break;
 				} catch (Exception e) {
@@ -174,100 +173,100 @@ public class AdvancedSettingsFragment extends Fragment implements View.OnClickLi
 							e.printStackTrace();
 						}
 					}
-					MobPush.setCareTopEvents(events);
+					OHLPush.setCareTopEvents(events);
 					showMessage(R.string.set_notification_event, "已设置触发事件");
 				}
 				break;
 			case R.id.bind_custom_kv:
-				InputParamsDialog bindDialog = new InputParamsDialog(getActivity());
-				bindDialog.setDialogTitle(R.string.update_custom_key);
-				bindDialog.setDialogLeftBtn(R.string.input_cancel);
-				bindDialog.setDialogRightBtn(R.string.input_ok);
-				bindDialog.show();
-				bindDialog.getKeyEditText().setHint(R.string.custom_key);
-				bindDialog.getValueEditText().setHint(R.string.custom_value);
-				bindDialog.getKeyEditText().setInputType(EditorInfo.TYPE_CLASS_TEXT);
-				bindDialog.getValueEditText().setInputType(EditorInfo.TYPE_CLASS_TEXT);
-				bindDialog.getRightBtn().setOnClickListener(new View.OnClickListener() {
-					@Override
-					public void onClick(View v) {
-						String[] customK = bindDialog.getKeyEditText().getText().toString().split(",");
-						String[] customV = bindDialog.getValueEditText().getText().toString().split(",");
-						int count = Math.min(customK.length, customV.length);
-						Map<String, String> map = new HashMap<>();
-						for (int i = 0; i < count; i++) {
-							map.put(customK[i], customV[i]);
-						}
-						showMessage(R.string.update_custom_key, "更新参数：" + HashonHelper.fromObject(map));
-						MobPush.bindPersonalizedParams(map, new MobPushCallback<MobPushResult>() {
-							@Override
-							public void onCallback(MobPushResult data) {
-								showMessage(R.string.update_custom_key, "更新参数含义返回结果:" + HashonHelper.fromObject(data));
-							}
-						});
-						bindDialog.dismiss();
-					}
-				});
+//				InputParamsDialog bindDialog = new InputParamsDialog(getActivity());
+//				bindDialog.setDialogTitle(R.string.update_custom_key);
+//				bindDialog.setDialogLeftBtn(R.string.input_cancel);
+//				bindDialog.setDialogRightBtn(R.string.input_ok);
+//				bindDialog.show();
+//				bindDialog.getKeyEditText().setHint(R.string.custom_key);
+//				bindDialog.getValueEditText().setHint(R.string.custom_value);
+//				bindDialog.getKeyEditText().setInputType(EditorInfo.TYPE_CLASS_TEXT);
+//				bindDialog.getValueEditText().setInputType(EditorInfo.TYPE_CLASS_TEXT);
+//				bindDialog.getRightBtn().setOnClickListener(new View.OnClickListener() {
+//					@Override
+//					public void onClick(View v) {
+//						String[] customK = bindDialog.getKeyEditText().getText().toString().split(",");
+//						String[] customV = bindDialog.getValueEditText().getText().toString().split(",");
+//						int count = Math.min(customK.length, customV.length);
+//						Map<String, String> map = new HashMap<>();
+//						for (int i = 0; i < count; i++) {
+//							map.put(customK[i], customV[i]);
+//						}
+//						showMessage(R.string.update_custom_key, "更新参数：" + HashonHelper.fromObject(map));
+//						OHLPush.bindPersonalizedParams(map, new OHLPushCallback<OHLPushResult>() {
+//							@Override
+//							public void onCallback(OHLPushResult data) {
+//								showMessage(R.string.update_custom_key, "更新参数含义返回结果:" + HashonHelper.fromObject(data));
+//							}
+//						});
+//						bindDialog.dismiss();
+//					}
+//				});
 				break;
 			case R.id.unbind_custom_kv:
-				InputDialog unbindDialog = new InputDialog(getActivity());
-				unbindDialog.setDialogTitle(R.string.delete_custom_key);
-				unbindDialog.setDialogLeftBtn(R.string.input_cancel);
-				unbindDialog.setDialogRightBtn(R.string.input_ok);
-				unbindDialog.show();
-				unbindDialog.getEditText().setHint(R.string.custom_key);
-				unbindDialog.getEditText().setInputType(EditorInfo.TYPE_CLASS_TEXT);
-				unbindDialog.getRightBtn().setOnClickListener(new View.OnClickListener() {
-					@Override
-					public void onClick(View v) {
-						String[] unBindCustomK = unbindDialog.getEditText().getText().toString().split(",");
-						showMessage(R.string.delete_custom_key, "删除参数含义：" + HashonHelper.fromObject(unBindCustomK));
-						MobPush.unBindPersonalizedParams(unBindCustomK, new MobPushCallback<MobPushResult>() {
-							@Override
-							public void onCallback(MobPushResult data) {
-								showMessage(R.string.delete_custom_key, "删除参数含义返回结果:" + HashonHelper.fromObject(data));
-							}
-						});
-						unbindDialog.dismiss();
-					}
-				});
+//				InputDialog unbindDialog = new InputDialog(getActivity());
+//				unbindDialog.setDialogTitle(R.string.delete_custom_key);
+//				unbindDialog.setDialogLeftBtn(R.string.input_cancel);
+//				unbindDialog.setDialogRightBtn(R.string.input_ok);
+//				unbindDialog.show();
+//				unbindDialog.getEditText().setHint(R.string.custom_key);
+//				unbindDialog.getEditText().setInputType(EditorInfo.TYPE_CLASS_TEXT);
+//				unbindDialog.getRightBtn().setOnClickListener(new View.OnClickListener() {
+//					@Override
+//					public void onClick(View v) {
+//						String[] unBindCustomK = unbindDialog.getEditText().getText().toString().split(",");
+//						showMessage(R.string.delete_custom_key, "删除参数含义：" + HashonHelper.fromObject(unBindCustomK));
+//						OHLPush.unBindPersonalizedParams(unBindCustomK, new OHLPushCallback<OHLPushResult>() {
+//							@Override
+//							public void onCallback(OHLPushResult data) {
+//								showMessage(R.string.delete_custom_key, "删除参数含义返回结果:" + HashonHelper.fromObject(data));
+//							}
+//						});
+//						unbindDialog.dismiss();
+//					}
+//				});
 				break;
 			case R.id.delete_all_custom_key:
 				showMessage(R.string.delete_all_custom_key);
-				MobPush.clearPersonalizedParams(new MobPushCallback<MobPushResult>() {
-					@Override
-					public void onCallback(MobPushResult data) {
-						showMessage(R.string.delete_all_custom_key, "清空所有参数含义返回结果:" + HashonHelper.fromObject(data));
-					}
-				});
+//				OHLPush.clearPersonalizedParams(new OHLPushCallback<OHLPushResult>() {
+//					@Override
+//					public void onCallback(OHLPushResult data) {
+//						showMessage(R.string.delete_all_custom_key, "清空所有参数含义返回结果:" + HashonHelper.fromObject(data));
+//					}
+//				});
 				break;
 			case R.id.but_gf_open:
-				MobPush.setGeofenceStatus(true);
-				showMessage(R.string.gf_open);
+//				OHLPush.setGeofenceStatus(true);
+//				showMessage(R.string.gf_open);
 				break;
 			case R.id.but_gf_close:
-				MobPush.setGeofenceStatus(false);
-				showMessage(R.string.gf_close);
+//				OHLPush.setGeofenceStatus(false);
+//				showMessage(R.string.gf_close);
 				break;
 			case R.id.but_gf_get:
-				MobPush.getGeofenceStatus(new MobPushCallback<Boolean>() {
-					@Override
-					public void onCallback(Boolean aBoolean) {
-						showMessage(R.string.get_gf_states, "GeofenceStatus:" + aBoolean);
-					}
-				});
+//				OHLPush.getGeofenceStatus(new OHLPushCallback<Boolean>() {
+//					@Override
+//					public void onCallback(Boolean aBoolean) {
+//						showMessage(R.string.get_gf_states, "GeofenceStatus:" + aBoolean);
+//					}
+//				});
 				break;
 			case R.id.but_delete_gf_id:
-				String id = deleteGfidEdt.getText().toString();
-				if (!TextUtils.isEmpty(id)) {
-					MobPush.deleteGeofence(id);
-					showMessage(R.string.delete_gf_id, "删除围栏id:" + id);
-				} else {
-					showMessage(R.string.delete_gf_id, "围栏id为空");
-				}
+//				String id = deleteGfidEdt.getText().toString();
+//				if (!TextUtils.isEmpty(id)) {
+//					OHLPush.deleteGeofence(id);
+//					showMessage(R.string.delete_gf_id, "删除围栏id:" + id);
+//				} else {
+//					showMessage(R.string.delete_gf_id, "围栏id为空");
+//				}
 				break;
 			case R.id.strengthenConnectAbility_cb:
-				MobPush.controlSCA(strengthenConnectAbilityCb.isChecked());
+				OHLPush.controlSCA(strengthenConnectAbilityCb.isChecked());
 				showMessage(R.string.strengthenConnectAbility, "已设置是否强化网络监听为：" + strengthenConnectAbilityCb.isChecked());
 				break;
 		}

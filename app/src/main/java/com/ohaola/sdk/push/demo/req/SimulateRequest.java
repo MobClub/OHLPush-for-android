@@ -5,8 +5,8 @@ import android.widget.Toast;
 
 import com.mob.MobCommunicator;
 import com.mob.MobSDK;
-import com.mob.pushsdk.MobPush;
-import com.mob.pushsdk.MobPushCallback;
+import com.ohaola.sdk.push.OHLPush;
+import com.ohaola.sdk.push.OHLPushCallback;
 
 import java.util.HashMap;
 
@@ -40,7 +40,7 @@ public class SimulateRequest {
 	 */
 	public static void sendPush(final int type, final String text, final int space, final String extras,
 								final String sound,
-								final MobPushCallback<Boolean> callback) {
+								final OHLPushCallback<Boolean> callback) {
 		sendPush(type, text, space, extras, sound, null, null, callback);
 	}
 
@@ -55,7 +55,7 @@ public class SimulateRequest {
 	 * @param data   推送Link指定界面需传输的数据
 	 */
 	public static void sendPush(final int type, final String text, final int space, final String extras, final String sound,
-								final String scheme, final String data, final MobPushCallback<Boolean> callback) {
+								final String scheme, final String data, final OHLPushCallback<Boolean> callback) {
 
 		if (MobSDK.isForb()) {
 			Toast.makeText(MobSDK.getContext(), "isForb true 检查是否同意了隐私协议", Toast.LENGTH_LONG).show();
@@ -68,7 +68,7 @@ public class SimulateRequest {
 		} else {
 			content = text;
 		}
-		MobPush.getRegistrationId(new MobPushCallback<String>() {
+		OHLPush.getRegistrationId(new OHLPushCallback<String>() {
 			public void onCallback(String regId) {
 				if (TextUtils.isEmpty(regId)) {
 					if (callback != null) {

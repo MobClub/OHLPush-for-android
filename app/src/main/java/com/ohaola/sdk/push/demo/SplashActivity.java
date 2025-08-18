@@ -10,7 +10,7 @@ import android.os.UserHandle;
 import android.view.View;
 
 import com.ohaola.sdk.push.demo.utils.PlayloadDelegate;
-import com.mob.pushsdk.MobPushNotifyMessage;
+
 import com.mob.tools.utils.Hashon;
 
 import java.util.HashMap;
