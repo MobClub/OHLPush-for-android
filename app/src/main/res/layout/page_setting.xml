@@ -1,0 +1,639 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <include layout="@layout/title_bar" />
+
+        <Button
+            android:id="@+id/localGone"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="是否消费过期本地通知" />
+
+        <Button
+            android:id="@+id/setPolicy_true"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/set_policy_true" />
+
+        <Button
+            android:id="@+id/setPolicy_false"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/set_policy_false" />
+
+        <Button
+            android:id="@+id/getRid"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/get_rid" />
+
+        <Button
+            android:id="@+id/getDeviceToken"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/get_device_token" />
+
+        <Button
+            android:id="@+id/setLargeIcon"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/set_large_icon" />
+
+        <Button
+            android:id="@+id/removeLargeIcon"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/remove_large_icon" />
+
+        <Button
+            android:id="@+id/setIcon"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="设置ICON" />
+
+        <Button
+            android:id="@+id/removeIcon"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="去除设置ICON" />
+
+        <Button
+            android:id="@+id/hiddenNotification"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/set_forground_hidden_notification" />
+
+        <Button
+            android:id="@+id/showNotification"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/set_forground_show_notification" />
+
+        <Button
+            android:id="@+id/bindMobile"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/bind_mobile" />
+
+        <Button
+            android:id="@+id/getMobile"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/get_mobile" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/restartPush"
+                style="@style/setting_btn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/restart_push" />
+
+            <Button
+                android:id="@+id/stopPush"
+                style="@style/setting_btn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:layout_weight="1"
+                android:text="@string/stop_push" />
+
+            <Button
+                android:id="@+id/isStopPush"
+                style="@style/setting_btn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:layout_weight="1"
+                android:text="@string/is_stop_push" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/setAlias"
+                style="@style/setting_btn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:layout_weight="1"
+                android:text="@string/set_alias" />
+
+            <Button
+                android:id="@+id/deleteAlias"
+                style="@style/setting_btn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+
+                android:text="@string/delete_alias" />
+
+            <Button
+                android:id="@+id/getAlias"
+                style="@style/setting_btn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:layout_weight="1"
+                android:text="@string/get_alias" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/addTags"
+                style="@style/setting_btn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:layout_weight="1"
+                android:text="@string/add_tags" />
+
+            <Button
+                android:id="@+id/deleteTags"
+                style="@style/setting_btn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="5dp"
+                android:layout_weight="1"
+                android:text="@string/delete_tags" />
+
+            <Button
+                android:id="@+id/getTags"
+                style="@style/setting_btn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/get_tags" />
+
+            <Button
+                android:id="@+id/clearTags"
+                style="@style/setting_btn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:layout_weight="1"
+                android:text="@string/clear_tags" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/showBadge"
+                style="@style/setting_btn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:layout_weight="1"
+                android:text="@string/show_badge" />
+
+            <Button
+                android:id="@+id/notShowBadge"
+                style="@style/setting_btn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="5dp"
+                android:layout_weight="1"
+                android:text="@string/not_show_badge" />
+
+            <Button
+                android:id="@+id/getShowBadge"
+                style="@style/setting_btn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="5dp"
+                android:layout_weight="1"
+                android:text="@string/get_show_badge" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_m"
+            android:layout_marginBottom="@dimen/margin_m"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/setBadge"
+                style="@style/setting_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:gravity="center"
+                android:text="@string/set_badge" />
+
+            <EditText
+                android:id="@+id/badgeEdt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:hint="@string/hint_set_badge"
+                android:inputType="number" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnSendLocal"
+                style="@style/setting_btn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:layout_weight="1"
+                android:text="@string/send_local" />
+
+            <Button
+                android:id="@+id/btnRemoveLocal"
+                style="@style/setting_btn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="5dp"
+                android:layout_weight="1"
+                android:text="@string/remove_local" />
+
+            <Button
+                android:id="@+id/btnClearLocal"
+                style="@style/setting_btn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="5dp"
+                android:layout_weight="1"
+                android:text="@string/clear_local" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnClearAll"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="5dp"
+            android:text="@string/clear_all" />
+
+        <Button
+            android:id="@+id/btnClearBadge"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="5dp"
+            android:text="@string/clear_badge" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_l"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/notification_channelId_edt"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="@string/notification_channel_id"
+                android:textSize="16sp" />
+
+            <EditText
+                android:id="@+id/notification_channel_name_edt"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="@string/notification_channel_name"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/notification_channel_importance_edt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:hint="@string/notification_channel_importance"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/create_notification_channel_btn"
+            style="@style/setting_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/create_notification_channel" />
+
+        <Button
+            android:id="@+id/check_tcp_btn"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_l"
+            android:text="@string/check_tcp_status" />
+
+        <Button
+            android:id="@+id/start_monitor_btn"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_l"
+            android:text="@string/start_monitor" />
+
+        <Button
+            android:id="@+id/stop_monitor_btn"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_l"
+            android:text="@string/stop_monitor" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_m"
+            android:layout_marginBottom="@dimen/margin_m"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/setMaxNotificationCount"
+                style="@style/setting_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:gravity="center"
+                android:text="@string/max_notification_count" />
+
+            <EditText
+                android:id="@+id/maxNotificationCountEdt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:hint="@string/hint_max_notification_count"
+                android:inputType="number" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_m"
+            android:layout_marginBottom="@dimen/margin_m"
+            android:orientation="horizontal">
+
+            <CheckBox
+                android:id="@+id/notification_group_cb"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/hint_notification_group" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_m"
+            android:layout_marginBottom="@dimen/margin_m"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/set_care_top_event_btn"
+                style="@style/setting_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:gravity="center"
+                android:text="@string/set_notification_event" />
+
+            <EditText
+                android:id="@+id/careTopEventEdt"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:hint="@string/hint_notification_event" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_m"
+            android:layout_marginBottom="@dimen/margin_m"
+            android:orientation="horizontal">
+
+            <CheckBox
+                android:id="@+id/strengthenConnectAbility_cb"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/strengthenConnectAbility" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/kill_Process"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_l"
+            android:text="@string/killProcess" />
+
+        <Button
+            android:id="@+id/isNotificationsEnabled"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_l"
+            android:text="@string/isNotificationsEnabled" />
+
+        <Button
+            android:id="@+id/bind_custom_kv"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+            android:gravity="center"
+            android:text="@string/update_custom_key" />
+
+        <Button
+            android:id="@+id/unbind_custom_kv"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+            android:gravity="center"
+            android:text="@string/delete_custom_key" />
+
+        <Button
+            android:id="@+id/delete_all_custom_key"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_l"
+            android:text="@string/delete_all_custom_key" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_m"
+            android:layout_marginBottom="@dimen/margin_m"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/tokenEdt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:hint="@string/hint_set_token"
+                android:inputType="text" />
+
+            <Button
+                android:id="@+id/setToken"
+                style="@style/setting_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:gravity="center"
+                android:text="@string/set_Token" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_m"
+            android:layout_marginBottom="@dimen/margin_m"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/channelEdt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:hint="@string/hint_set_channel"
+                android:inputType="text" />
+
+            <EditText
+                android:id="@+id/channel_tokenEdt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:hint="@string/hint_set_token"
+                android:inputType="text" />
+
+            <Button
+                android:id="@+id/set_channel_token"
+                style="@style/setting_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:gravity="center"
+                android:text="@string/set_channel_Token" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/but_gf_open"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_l"
+            android:text="打开地理围栏" />
+
+        <Button
+            android:id="@+id/but_gf_close"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_l"
+            android:text="关闭地理围栏" />
+
+        <Button
+            android:id="@+id/but_gf_get"
+            style="@style/setting_btn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_l"
+            android:text="获取地理围栏开关状态" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_m"
+            android:layout_marginBottom="@dimen/margin_m"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/delete_gf_id"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:hint="输入围栏id" />
+
+            <Button
+                android:id="@+id/but_delete_gf_id"
+                style="@style/setting_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:gravity="center"
+                android:text="删除围栏监听" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/startTestMdc"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/margin_l"
+                android:layout_weight="1"
+                android:background="@color/white" />
+
+            <Button
+                android:id="@+id/startTest"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/margin_l"
+                android:layout_weight="1"
+                android:background="@color/white"
+                android:text="1" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

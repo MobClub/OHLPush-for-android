@@ -1,0 +1,115 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+
+buildscript {
+//    String urlStr = "http://mvn.mob.com/android"
+//    String urlStr = "https://mvn.zztfly.com/android"
+    String urlStr = "http://10.89.104.129:8080/job/iMaven/ws/android"
+    if (hasProperty("mavenUrl")) {
+        urlStr = getProperty("mavenUrl")
+    }
+    println "mavenUrl: ${urlStr}, ${hasProperty("mavenUrl")}"
+    ext {
+        mavenUrl = urlStr
+    }
+
+    repositories {
+        maven { url = uri("https://maven.aliyun.com/repository/google") }
+        maven { url = uri("https://maven.aliyun.com/repository/gradle-plugin") }
+        maven { url = uri("https://maven.aliyun.com/repository/public") }
+        maven {
+            url "https://repo1.maven.org/maven2/"
+        }
+        maven {
+            url mavenUrl
+            allowInsecureProtocol = true
+        }
+        // huawei maven
+        maven {
+            url 'http://developer.huawei.com/repo/'
+            allowInsecureProtocol = true
+        }
+        google()
+        mavenCentral()
+        maven { url "http://maven.aliyun.com/nexus/content/groups/public/" }
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:3.6.3'
+        // 注册MobSDK
+        classpath 'com.mob.sdk:MobSDK2:+'
+//        classpath 'cn.fly.sdk:FlySDK:+'
+		// 注册google services 用于集成FCM，不集成FCM可不配置
+		classpath 'com.google.gms:google-services:4.3.10'
+		classpath 'net.sf.proguard:proguard-gradle:6.2.2'
+    }
+
+    configurations.all {
+        resolutionStrategy.cacheDynamicVersionsFor 0, 'seconds'
+        resolutionStrategy.cacheChangingModulesFor 0, 'seconds'
+    }
+}
+
+allprojects {
+    repositories {
+        maven { url = uri("https://maven.aliyun.com/repository/google") }
+        maven { url = uri("https://maven.aliyun.com/repository/gradle-plugin") }
+        maven { url = uri("https://maven.aliyun.com/repository/public") }
+        maven {
+            url "https://repo1.maven.org/maven2/"
+        }
+        maven {
+            url mavenUrl
+            allowInsecureProtocol = true
+        }
+        // huawei maven
+        maven {
+            url 'http://developer.huawei.com/repo/'
+            allowInsecureProtocol = true
+        }
+        google()
+        mavenCentral()
+        maven { url "http://maven.aliyun.com/nexus/content/groups/public/" }
+    }
+    configurations.all {
+        resolutionStrategy.cacheDynamicVersionsFor 0, 'seconds'
+    }
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}
+
+
+ext{
+    compileSdkVersion = 31
+    buildToolsVersion = '29.0.0'
+
+    minSdkVersion = 21
+    targetSdkVersion = 31
+    versionCode = 440
+    versionName = "4.4.0"
+}
+
+String findBuildTools() {
+    def sdkDir = System.env.ANDROID_HOME
+    if(sdkDir == null) {
+        def localProperties = new File(project.rootDir, "local.properties")
+        if (localProperties.exists()) {
+            Properties properties = new Properties()
+            localProperties.withInputStream {
+                instr->properties.load(instr)
+            }
+            sdkDir = properties.getProperty('sdk.dir')
+        }
+    }
+    if (sdkDir != null) {
+        def buildTools = new File(sdkDir, "build-tools")
+        if (buildTools.exists()) {
+            def tools = buildTools.list()
+            if (tools != null) {
+                Arrays.sort(tools)
+                return tools[tools.length - 1]
+            }
+        }
+    }
+    return "25.0.1"
+}

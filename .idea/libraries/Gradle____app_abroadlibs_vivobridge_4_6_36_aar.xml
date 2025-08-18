@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="Gradle: ./app/abroadlibs/vivobridge-4.6.36.aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/81f71702a215b8cb12c6ff00ac8f8ed3/vivobridge-4.6.36/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/81f71702a215b8cb12c6ff00ac8f8ed3/vivobridge-4.6.36/AndroidManifest.xml" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

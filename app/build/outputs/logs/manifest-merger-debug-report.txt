@@ -1,0 +1,1125 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:2:1-424:12
+INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:2:1-424:12
+INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:2:1-424:12
+INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:2:1-424:12
+MERGED from [meizubridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/c9656d5120d4ec34f1978c2894932e05/meizubridge-4.6.36/AndroidManifest.xml:2:1-8:12
+MERGED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:2:1-26:12
+MERGED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:2:1-76:12
+MERGED from [vivobridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/81f71702a215b8cb12c6ff00ac8f8ed3/vivobridge-4.6.36/AndroidManifest.xml:2:1-8:12
+MERGED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:2:1-40:12
+MERGED from [oppobridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/173ccfc0f44dcca1a574db330d538976/oppobridge-4.6.36/AndroidManifest.xml:2:1-8:12
+MERGED from [FlyCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/595b2ca59df5efa2ec87c27b09d56431/FlyCore-2025.0606.1647/AndroidManifest.xml:2:1-24:12
+MERGED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:2:1-45:12
+MERGED from [honorbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/5801ec0c5460363fee02820cacdebec2/honorbridge-4.6.36/AndroidManifest.xml:2:1-8:12
+MERGED from [MobCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/bef83c82ea3ea14df87ab9142d88d8d9/MobCore-2025.0606.1647/AndroidManifest.xml:2:1-19:12
+MERGED from [xiaomibridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/4eb6c15b5248d7c4b1329db3895fb49d/xiaomibridge-4.6.36/AndroidManifest.xml:2:1-8:12
+MERGED from [huaweibridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/82a0c6809a08db3bf249f5c0d8b4fa04/huaweibridge-4.6.36/AndroidManifest.xml:2:1-17:12
+MERGED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:2:1-44:12
+MERGED from [androidx.appcompat:appcompat:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/190c96105aa9fe408b9a569370b9e195/appcompat-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.tencent.bugly:crashreport:4.1.9.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/854f74b8a52e669d0de5677a6278201c/crashreport-4.1.9.3/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/1ae4a34f80d78ed594912acfc75a23ec/fragment-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/bbb6d3b292f16601c1dd746a07f64250/appcompat-resources-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/dd54982dca715282a14d17d10941f40f/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8c390364b0e40d93a7203091650891b3/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/441ee087f65e51060b15e0c0408aa903/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/b371a1e1d4572a84fc2543277f2952b5/activity-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/cd61eb22b4e6c20979b046df91be87b2/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/0f15d70fdf9c8a22358767a29356f946/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/34d7b7ebd6398dd46ae28072cc2ac731/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/4a28353ce8ec39e1530be2147ecb4479/core-1.1.0/AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/cd17cd864517b91d5b3dd3f2ddbb352d/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/0ed25ff9d699a5c7f65cf8a4919263c3/versionedparcelable-1.1.0/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/c7c339ef4cfee37e5f4ad92e73e16c4d/lifecycle-runtime-2.1.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/da329c08f43084d50995aa0657d85f67/lifecycle-viewmodel-2.1.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/194d42592b78120ae359ff6a5a054c4e/savedstate-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/5fc50f9cfe43344d80a9196ea1e8038a/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/7fe995c2a06f10108ffde9fec8504c84/lifecycle-livedata-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/09882f7dc4c3dec8611c59bb53c3900c/lifecycle-livedata-core-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/372482ef7079039e40e9502c550bcf3d/core-runtime-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:2:1-43:12
+MERGED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:2:1-22:12
+MERGED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:2:1-36:12
+MERGED from [com.mob.push.plugins:r-meizu:5.0.2] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/c7d2f30f4ff2853a3b4c0ca01c72fc26/r-meizu-5.0.2/AndroidManifest.xml:2:1-14:12
+MERGED from [com.mob.push.plugins:r-fcm:23.2.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/06752d60fe51673e63a4a709f6c46da2/r-fcm-23.2.1/AndroidManifest.xml:2:1-18:12
+MERGED from [com.mob.push.plugins:oppo:3.5.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/efaf0280d6a9fdc875be9c9cd19186f9/oppo-3.5.3/AndroidManifest.xml:2:1-17:12
+MERGED from [com.mob.push.plugins:r-vivo:4.0.4] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/d742bba6deb40160b73086df1aa55470/r-vivo-4.0.4/AndroidManifest.xml:2:1-16:12
+MERGED from [com.mob.push.plugins:r-honor:8.0.12307] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/e6388a88916a799a4ceffe3e684265e1/r-honor-8.0.12307/AndroidManifest.xml:2:1-11:12
+INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:2:1-424:12
+INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:2:1-424:12
+INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:2:1-424:12
+	package
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:3:5-39
+		INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:2:1-424:12
+		INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:2:1-424:12
+		INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.EXPAND_STATUS_BAR
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:5:5-76
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:5:22-73
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:6:5-81
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:6:22-78
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:7:22-76
+uses-permission#android.permission.ACCESS_BACKGROUND_LOCATION
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:8:5-85
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:8:22-82
+application
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:10:5-422:19
+MERGED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:8:5-25:19
+MERGED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:8:5-25:19
+MERGED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:9:5-74:19
+MERGED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:9:5-74:19
+MERGED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:9:5-39:19
+MERGED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:9:5-39:19
+MERGED from [FlyCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/595b2ca59df5efa2ec87c27b09d56431/FlyCore-2025.0606.1647/AndroidManifest.xml:8:2-23:19
+MERGED from [FlyCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/595b2ca59df5efa2ec87c27b09d56431/FlyCore-2025.0606.1647/AndroidManifest.xml:8:2-23:19
+MERGED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:11:5-43:19
+MERGED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:11:5-43:19
+MERGED from [MobCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/bef83c82ea3ea14df87ab9142d88d8d9/MobCore-2025.0606.1647/AndroidManifest.xml:8:2-18:19
+MERGED from [MobCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/bef83c82ea3ea14df87ab9142d88d8d9/MobCore-2025.0606.1647/AndroidManifest.xml:8:2-18:19
+MERGED from [huaweibridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/82a0c6809a08db3bf249f5c0d8b4fa04/huaweibridge-4.6.36/AndroidManifest.xml:8:5-16:19
+MERGED from [huaweibridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/82a0c6809a08db3bf249f5c0d8b4fa04/huaweibridge-4.6.36/AndroidManifest.xml:8:5-16:19
+MERGED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:17:5-42:19
+MERGED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:17:5-42:19
+MERGED from [androidx.core:core:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/4a28353ce8ec39e1530be2147ecb4479/core-1.1.0/AndroidManifest.xml:24:5-89
+MERGED from [androidx.core:core:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/4a28353ce8ec39e1530be2147ecb4479/core-1.1.0/AndroidManifest.xml:24:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/0ed25ff9d699a5c7f65cf8a4919263c3/versionedparcelable-1.1.0/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/0ed25ff9d699a5c7f65cf8a4919263c3/versionedparcelable-1.1.0/AndroidManifest.xml:24:5-25:19
+MERGED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:16:5-41:19
+MERGED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:16:5-41:19
+MERGED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:14:5-20:19
+MERGED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:14:5-20:19
+MERGED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:14:5-34:19
+MERGED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:14:5-34:19
+MERGED from [com.mob.push.plugins:r-fcm:23.2.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/06752d60fe51673e63a4a709f6c46da2/r-fcm-23.2.1/AndroidManifest.xml:15:5-16:19
+MERGED from [com.mob.push.plugins:r-fcm:23.2.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/06752d60fe51673e63a4a709f6c46da2/r-fcm-23.2.1/AndroidManifest.xml:15:5-16:19
+MERGED from [com.mob.push.plugins:oppo:3.5.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/efaf0280d6a9fdc875be9c9cd19186f9/oppo-3.5.3/AndroidManifest.xml:11:5-15:19
+MERGED from [com.mob.push.plugins:oppo:3.5.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/efaf0280d6a9fdc875be9c9cd19186f9/oppo-3.5.3/AndroidManifest.xml:11:5-15:19
+MERGED from [com.mob.push.plugins:r-vivo:4.0.4] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/d742bba6deb40160b73086df1aa55470/r-vivo-4.0.4/AndroidManifest.xml:9:5-14:19
+MERGED from [com.mob.push.plugins:r-vivo:4.0.4] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/d742bba6deb40160b73086df1aa55470/r-vivo-4.0.4/AndroidManifest.xml:9:5-14:19
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/4a28353ce8ec39e1530be2147ecb4479/core-1.1.0/AndroidManifest.xml:24:18-86
+	android:supportsRtl
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:16:9-35
+	android:label
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:14:9-41
+	android:icon
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:13:9-43
+	android:allowBackup
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:12:9-35
+	android:theme
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:17:9-62
+	android:logo
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:15:9-43
+	android:usesCleartextTraffic
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:18:9-44
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:11:9-40
+activity#com.ohaola.sdk.push.demo.SettingFragmentPageActivity
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:19:9-21:40
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:21:13-37
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:20:13-56
+activity#com.ohaola.sdk.push.demo.MainActivity
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:22:9-39:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:26:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:25:13-36
+	android:configChanges
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:24:13-59
+	android:theme
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:27:13-69
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:23:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:28:13-31:29
+action#android.intent.action.MAIN
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:29:17-69
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:29:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:30:17-77
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:30:27-74
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.DEFAULT+data:host:com.mob.mobpush.linkhome+data:scheme:mlink
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:32:13-38:29
+action#android.intent.action.VIEW
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:33:17-69
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:33:25-66
+category#android.intent.category.DEFAULT
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:34:17-76
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:34:27-73
+data
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:35:17-37:46
+	android:host
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:36:21-60
+	android:scheme
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:37:21-43
+activity#com.ohaola.sdk.push.demo.JumpActivity
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:40:9-50
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:40:19-47
+activity#com.ohaola.sdk.push.demo.LinkOneActivity
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:41:9-59:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:45:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:44:13-36
+	android:configChanges
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:43:13-59
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:42:13-44
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:com.mob.mobpush.linkone+data:scheme:mlink
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:46:13-58:29
+category#android.intent.category.BROWSABLE
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:49:17-78
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:49:27-75
+activity#com.ohaola.sdk.push.demo.LinkTwoActivity
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:60:9-78:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:64:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:63:13-36
+	android:configChanges
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:62:13-59
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:61:13-44
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:com.mob.mobpush.linktwo+data:scheme:mlink
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:65:13-77:29
+activity#com.ohaola.sdk.push.demo.TestActivity
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:79:9-50
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:79:19-47
+activity#com.ohaola.sdk.push.demo.LinkTreeActivity
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:80:9-98:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:84:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:83:13-36
+	android:configChanges
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:82:13-59
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:81:13-45
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:com.mob.mobpush.linktree+data:scheme:mlink
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:85:13-97:29
+activity#com.ohaola.sdk.push.demo.LinkFourActivity
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:99:9-118:20
+	android:screenOrientation
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:103:13-49
+	android:windowSoftInputMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:104:13-67
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:102:13-36
+	android:configChanges
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:101:13-97
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:100:13-45
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:com.mob.mobpush.linkfour+data:scheme:mlink
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:105:13-117:29
+activity#com.ohaola.sdk.push.demo.TestMdcActivity
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:119:9-121:40
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:121:13-37
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:120:13-44
+activity#com.ohaola.sdk.push.demo.TestMdcActivity1
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:122:9-131:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:125:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:124:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:123:13-45
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.DEFAULT
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:126:13-130:29
+activity#com.ohaola.sdk.push.demo.TestMdcActivity2
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:132:9-141:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:135:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:134:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:133:13-45
+activity#com.ohaola.sdk.push.demo.TestMdcActivity3
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:142:9-151:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:145:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:144:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:143:13-45
+activity#com.ohaola.sdk.push.demo.TestMdcActivity4
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:152:9-161:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:155:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:154:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:153:13-45
+activity#com.ohaola.sdk.push.demo.TestMdcActivity5
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:162:9-171:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:165:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:164:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:163:13-45
+activity#com.ohaola.sdk.push.demo.TestMdcActivity6
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:172:9-181:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:175:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:174:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:173:13-45
+activity#com.ohaola.sdk.push.demo.TestMdcActivity7
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:182:9-191:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:185:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:184:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:183:13-45
+activity#com.ohaola.sdk.push.demo.TestMdcActivity8
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:192:9-201:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:195:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:194:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:193:13-45
+activity#com.ohaola.sdk.push.demo.TestMdcActivity9
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:202:9-211:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:205:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:204:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:203:13-45
+activity#com.ohaola.sdk.push.demo.TestMdcActivity10
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:212:9-221:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:215:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:214:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:213:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity11
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:222:9-231:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:225:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:224:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:223:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity12
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:232:9-241:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:235:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:234:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:233:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity13
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:242:9-251:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:245:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:244:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:243:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity14
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:252:9-261:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:255:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:254:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:253:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity15
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:262:9-271:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:265:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:264:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:263:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity16
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:272:9-281:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:275:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:274:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:273:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity17
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:282:9-291:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:285:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:284:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:283:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity18
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:292:9-301:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:295:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:294:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:293:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity19
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:302:9-311:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:305:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:304:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:303:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity20
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:312:9-321:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:315:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:314:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:313:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity21
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:322:9-331:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:325:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:324:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:323:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity22
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:332:9-341:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:335:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:334:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:333:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity23
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:342:9-351:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:345:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:344:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:343:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity24
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:352:9-361:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:355:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:354:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:353:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity25
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:362:9-371:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:365:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:364:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:363:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity26
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:372:9-381:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:375:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:374:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:373:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity27
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:382:9-391:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:385:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:384:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:383:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity28
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:392:9-401:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:395:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:394:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:393:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity29
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:402:9-411:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:405:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:404:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:403:13-46
+activity#com.ohaola.sdk.push.demo.TestMdcActivity30
+ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:412:9-421:20
+	android:launchMode
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:415:13-44
+	android:exported
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:414:13-36
+	android:name
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:413:13-46
+uses-sdk
+INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+MERGED from [meizubridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/c9656d5120d4ec34f1978c2894932e05/meizubridge-4.6.36/AndroidManifest.xml:5:5-6:41
+MERGED from [meizubridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/c9656d5120d4ec34f1978c2894932e05/meizubridge-4.6.36/AndroidManifest.xml:5:5-6:41
+MERGED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:5:5-6:41
+MERGED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:5:5-6:41
+MERGED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:5:2-7:35
+MERGED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:5:2-7:35
+MERGED from [vivobridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/81f71702a215b8cb12c6ff00ac8f8ed3/vivobridge-4.6.36/AndroidManifest.xml:5:5-6:41
+MERGED from [vivobridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/81f71702a215b8cb12c6ff00ac8f8ed3/vivobridge-4.6.36/AndroidManifest.xml:5:5-6:41
+MERGED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:5:2-7:35
+MERGED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:5:2-7:35
+MERGED from [oppobridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/173ccfc0f44dcca1a574db330d538976/oppobridge-4.6.36/AndroidManifest.xml:5:5-6:41
+MERGED from [oppobridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/173ccfc0f44dcca1a574db330d538976/oppobridge-4.6.36/AndroidManifest.xml:5:5-6:41
+MERGED from [FlyCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/595b2ca59df5efa2ec87c27b09d56431/FlyCore-2025.0606.1647/AndroidManifest.xml:4:2-6:35
+MERGED from [FlyCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/595b2ca59df5efa2ec87c27b09d56431/FlyCore-2025.0606.1647/AndroidManifest.xml:4:2-6:35
+MERGED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:5:5-7:41
+MERGED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:5:5-7:41
+MERGED from [honorbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/5801ec0c5460363fee02820cacdebec2/honorbridge-4.6.36/AndroidManifest.xml:5:5-6:41
+MERGED from [honorbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/5801ec0c5460363fee02820cacdebec2/honorbridge-4.6.36/AndroidManifest.xml:5:5-6:41
+MERGED from [MobCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/bef83c82ea3ea14df87ab9142d88d8d9/MobCore-2025.0606.1647/AndroidManifest.xml:4:2-6:35
+MERGED from [MobCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/bef83c82ea3ea14df87ab9142d88d8d9/MobCore-2025.0606.1647/AndroidManifest.xml:4:2-6:35
+MERGED from [xiaomibridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/4eb6c15b5248d7c4b1329db3895fb49d/xiaomibridge-4.6.36/AndroidManifest.xml:5:5-6:41
+MERGED from [xiaomibridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/4eb6c15b5248d7c4b1329db3895fb49d/xiaomibridge-4.6.36/AndroidManifest.xml:5:5-6:41
+MERGED from [huaweibridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/82a0c6809a08db3bf249f5c0d8b4fa04/huaweibridge-4.6.36/AndroidManifest.xml:5:5-6:41
+MERGED from [huaweibridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/82a0c6809a08db3bf249f5c0d8b4fa04/huaweibridge-4.6.36/AndroidManifest.xml:5:5-6:41
+MERGED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:6:5-47
+MERGED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:6:5-47
+MERGED from [androidx.appcompat:appcompat:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/190c96105aa9fe408b9a569370b9e195/appcompat-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/190c96105aa9fe408b9a569370b9e195/appcompat-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.tencent.bugly:crashreport:4.1.9.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/854f74b8a52e669d0de5677a6278201c/crashreport-4.1.9.3/AndroidManifest.xml:7:5-9:41
+MERGED from [com.tencent.bugly:crashreport:4.1.9.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/854f74b8a52e669d0de5677a6278201c/crashreport-4.1.9.3/AndroidManifest.xml:7:5-9:41
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/1ae4a34f80d78ed594912acfc75a23ec/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/1ae4a34f80d78ed594912acfc75a23ec/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/bbb6d3b292f16601c1dd746a07f64250/appcompat-resources-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/bbb6d3b292f16601c1dd746a07f64250/appcompat-resources-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/dd54982dca715282a14d17d10941f40f/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/dd54982dca715282a14d17d10941f40f/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8c390364b0e40d93a7203091650891b3/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8c390364b0e40d93a7203091650891b3/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/441ee087f65e51060b15e0c0408aa903/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/441ee087f65e51060b15e0c0408aa903/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/b371a1e1d4572a84fc2543277f2952b5/activity-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/b371a1e1d4572a84fc2543277f2952b5/activity-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/cd61eb22b4e6c20979b046df91be87b2/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/cd61eb22b4e6c20979b046df91be87b2/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/0f15d70fdf9c8a22358767a29356f946/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/0f15d70fdf9c8a22358767a29356f946/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/34d7b7ebd6398dd46ae28072cc2ac731/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/34d7b7ebd6398dd46ae28072cc2ac731/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/4a28353ce8ec39e1530be2147ecb4479/core-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/4a28353ce8ec39e1530be2147ecb4479/core-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/cd17cd864517b91d5b3dd3f2ddbb352d/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/cd17cd864517b91d5b3dd3f2ddbb352d/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/0ed25ff9d699a5c7f65cf8a4919263c3/versionedparcelable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/0ed25ff9d699a5c7f65cf8a4919263c3/versionedparcelable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/c7c339ef4cfee37e5f4ad92e73e16c4d/lifecycle-runtime-2.1.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/c7c339ef4cfee37e5f4ad92e73e16c4d/lifecycle-runtime-2.1.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/da329c08f43084d50995aa0657d85f67/lifecycle-viewmodel-2.1.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/da329c08f43084d50995aa0657d85f67/lifecycle-viewmodel-2.1.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/194d42592b78120ae359ff6a5a054c4e/savedstate-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/194d42592b78120ae359ff6a5a054c4e/savedstate-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/5fc50f9cfe43344d80a9196ea1e8038a/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/5fc50f9cfe43344d80a9196ea1e8038a/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/7fe995c2a06f10108ffde9fec8504c84/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/7fe995c2a06f10108ffde9fec8504c84/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/09882f7dc4c3dec8611c59bb53c3900c/lifecycle-livedata-core-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/09882f7dc4c3dec8611c59bb53c3900c/lifecycle-livedata-core-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/372482ef7079039e40e9502c550bcf3d/core-runtime-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/372482ef7079039e40e9502c550bcf3d/core-runtime-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:7:5-43
+MERGED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:7:5-43
+MERGED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:6:5-8:41
+MERGED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:6:5-8:41
+MERGED from [com.mob.push.plugins:r-meizu:5.0.2] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/c7d2f30f4ff2853a3b4c0ca01c72fc26/r-meizu-5.0.2/AndroidManifest.xml:5:5-7:41
+MERGED from [com.mob.push.plugins:r-meizu:5.0.2] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/c7d2f30f4ff2853a3b4c0ca01c72fc26/r-meizu-5.0.2/AndroidManifest.xml:5:5-7:41
+MERGED from [com.mob.push.plugins:r-fcm:23.2.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/06752d60fe51673e63a4a709f6c46da2/r-fcm-23.2.1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.mob.push.plugins:r-fcm:23.2.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/06752d60fe51673e63a4a709f6c46da2/r-fcm-23.2.1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.mob.push.plugins:oppo:3.5.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/efaf0280d6a9fdc875be9c9cd19186f9/oppo-3.5.3/AndroidManifest.xml:7:5-9:41
+MERGED from [com.mob.push.plugins:oppo:3.5.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/efaf0280d6a9fdc875be9c9cd19186f9/oppo-3.5.3/AndroidManifest.xml:7:5-9:41
+MERGED from [com.mob.push.plugins:r-vivo:4.0.4] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/d742bba6deb40160b73086df1aa55470/r-vivo-4.0.4/AndroidManifest.xml:5:5-7:41
+MERGED from [com.mob.push.plugins:r-vivo:4.0.4] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/d742bba6deb40160b73086df1aa55470/r-vivo-4.0.4/AndroidManifest.xml:5:5-7:41
+MERGED from [com.mob.push.plugins:r-honor:8.0.12307] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/e6388a88916a799a4ceffe3e684265e1/r-honor-8.0.12307/AndroidManifest.xml:5:5-7:41
+MERGED from [com.mob.push.plugins:r-honor:8.0.12307] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/e6388a88916a799a4ceffe3e684265e1/r-honor-8.0.12307/AndroidManifest.xml:5:5-7:41
+INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+		ADDED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+		MERGED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+		MERGED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+		MERGED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+		MERGED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+		MERGED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+		MERGED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+		MERGED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+		MERGED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml
+service#com.mob.pushsdk.plugins.fcm.FCMFirebaseInstanceIdService
+ADDED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:9:9-15:19
+	android:exported
+		ADDED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:11:13-36
+	android:name
+		ADDED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:10:13-84
+intent-filter#action:name:com.google.firebase.INSTANCE_ID_EVENT
+ADDED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:12:13-14:29
+action#com.google.firebase.INSTANCE_ID_EVENT
+ADDED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:13:17-80
+	android:name
+		ADDED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:13:25-77
+receiver#com.mob.pushsdk.plugins.fcm.FCMFireMessagingReceiver
+ADDED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:17:9-24:20
+	android:exported
+		ADDED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:19:13-36
+	android:permission
+		ADDED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:20:13-73
+	android:name
+		ADDED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:18:13-80
+intent-filter#action:name:com.google.android.c2dm.intent.RECEIVE
+ADDED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:21:13-23:29
+action#com.google.android.c2dm.intent.RECEIVE
+ADDED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:22:17-81
+	android:name
+		ADDED from [fcmbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/42561c233567c3a774d7254a7c9b0352/fcmbridge-4.6.36/AndroidManifest.xml:22:25-78
+service#com.mob.MobACService
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:10:9-17:19
+	android:enabled
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:12:13-35
+	android:exported
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:13:13-36
+	android:name
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:11:13-48
+intent-filter#action:name:com.mob.service.action.MOB_AC_SERVICE
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:14:13-16:29
+action#com.mob.service.action.MOB_AC_SERVICE
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:15:17-80
+	android:name
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:15:25-77
+activity#com.mob.id.MobIDActivity
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:19:9-27:20
+	android:exported
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:21:13-36
+	android:theme
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:22:13-83
+	android:name
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:20:13-52
+intent-filter#action:name:com.mob.id.app_30000+category:name:android.intent.category.DEFAULT
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:23:13-26:29
+action#com.mob.id.app_30000
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:24:17-63
+	android:name
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:24:25-60
+service#com.mob.id.MobIDService
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:29:9-36:19
+	android:enabled
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:31:13-35
+	android:exported
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:32:13-36
+	android:name
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:30:13-51
+intent-filter#action:name:com.mob.intent.MOB_ID_SERVICE
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:33:13-35:29
+action#com.mob.intent.MOB_ID_SERVICE
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:34:17-72
+	android:name
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:34:25-69
+meta-data#mob_guard_version
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:38:9-40:37
+	android:value
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:40:13-34
+	android:name
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:39:13-45
+meta-data#mob_id_ver
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:42:9-44:37
+	android:value
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:44:13-34
+	android:name
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:43:13-38
+activity#com.mob.guard.MobTranPullUpActivity
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:46:9-54:20
+	android:exported
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:48:13-36
+	android:theme
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:49:13-83
+	android:name
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:47:13-63
+intent-filter#action:name:com.mob.open.app_20000+category:name:android.intent.category.DEFAULT
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:50:13-53:29
+action#com.mob.open.app_20000
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:51:17-65
+	android:name
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:51:25-62
+activity#com.mob.guard.MobTranPullLockActivity
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:56:9-64:20
+	android:exported
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:58:13-36
+	android:theme
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:59:13-83
+	android:name
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:57:13-65
+intent-filter#action:name:com.mob.open.app_lk+category:name:android.intent.category.DEFAULT
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:60:13-63:29
+action#com.mob.open.app_lk
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:61:17-62
+	android:name
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:61:25-59
+service#com.mob.guard.MobGuardPullUpService
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:66:9-73:19
+	android:enabled
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:68:13-35
+	android:exported
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:69:13-36
+	android:name
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:67:13-63
+intent-filter#action:name:com.mob.intent.MOB_GUARD_SERVICE
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:70:13-72:29
+action#com.mob.intent.MOB_GUARD_SERVICE
+ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:71:17-75
+	android:name
+		ADDED from [MobIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/175662600a3578bb71818a5aeb9f26e4/MobIDS-2025.0606.1647/AndroidManifest.xml:71:25-72
+meta-data#fly_id_ver
+ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:10:3-12:28
+	android:value
+		ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:12:4-25
+	android:name
+		ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:11:4-29
+activity#cn.fly.id.FlyIDActivity
+ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:13:9-21:20
+	android:exported
+		ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:15:13-36
+	android:theme
+		ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:16:13-83
+	android:name
+		ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:14:13-51
+intent-filter#action:name:cn.fly.id.app_30000+category:name:android.intent.category.DEFAULT
+ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:17:13-20:29
+action#cn.fly.id.app_30000
+ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:18:17-62
+	android:name
+		ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:18:25-59
+service#cn.fly.id.FlyIDService
+ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:23:3-30:13
+	android:enabled
+		ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:25:4-26
+	android:exported
+		ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:26:4-27
+	android:name
+		ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:24:4-41
+intent-filter#action:name:cn.fly.intent.FLY_ID_SERVICE
+ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:27:4-29:20
+action#cn.fly.intent.FLY_ID_SERVICE
+ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:28:5-59
+	android:name
+		ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:28:13-56
+service#cn.fly.FlyACService
+ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:31:3-38:13
+	android:enabled
+		ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:33:4-26
+	android:exported
+		ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:34:4-27
+	android:name
+		ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:32:4-38
+intent-filter#action:name:cn.fly.service.action.FLY_AC_SERVICE
+ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:35:4-37:20
+action#cn.fly.service.action.FLY_AC_SERVICE
+ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:36:5-67
+	android:name
+		ADDED from [FlyIDS-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/8e85067106812fadfe1556e7903e5054/FlyIDS-2025.0606.1647/AndroidManifest.xml:36:13-64
+provider#cn.fly.FlyProvider
+ADDED from [FlyCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/595b2ca59df5efa2ec87c27b09d56431/FlyCore-2025.0606.1647/AndroidManifest.xml:9:3-13:34
+	android:authorities
+		ADDED from [FlyCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/595b2ca59df5efa2ec87c27b09d56431/FlyCore-2025.0606.1647/AndroidManifest.xml:11:4-61
+	android:multiprocess
+		ADDED from [FlyCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/595b2ca59df5efa2ec87c27b09d56431/FlyCore-2025.0606.1647/AndroidManifest.xml:13:4-31
+	android:exported
+		ADDED from [FlyCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/595b2ca59df5efa2ec87c27b09d56431/FlyCore-2025.0606.1647/AndroidManifest.xml:12:4-28
+	android:name
+		ADDED from [FlyCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/595b2ca59df5efa2ec87c27b09d56431/FlyCore-2025.0606.1647/AndroidManifest.xml:10:4-37
+activity#cn.fly.id.NFlyIDSYActivity
+ADDED from [FlyCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/595b2ca59df5efa2ec87c27b09d56431/FlyCore-2025.0606.1647/AndroidManifest.xml:14:3-22:14
+	android:exported
+		ADDED from [FlyCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/595b2ca59df5efa2ec87c27b09d56431/FlyCore-2025.0606.1647/AndroidManifest.xml:16:4-27
+	android:theme
+		ADDED from [FlyCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/595b2ca59df5efa2ec87c27b09d56431/FlyCore-2025.0606.1647/AndroidManifest.xml:17:4-74
+	android:name
+		ADDED from [FlyCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/595b2ca59df5efa2ec87c27b09d56431/FlyCore-2025.0606.1647/AndroidManifest.xml:15:4-45
+intent-filter#action:name:cn.fly.id.app_lk+category:name:android.intent.category.DEFAULT
+ADDED from [FlyCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/595b2ca59df5efa2ec87c27b09d56431/FlyCore-2025.0606.1647/AndroidManifest.xml:18:4-21:20
+action#cn.fly.id.app_lk
+ADDED from [FlyCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/595b2ca59df5efa2ec87c27b09d56431/FlyCore-2025.0606.1647/AndroidManifest.xml:19:5-47
+	android:name
+		ADDED from [FlyCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/595b2ca59df5efa2ec87c27b09d56431/FlyCore-2025.0606.1647/AndroidManifest.xml:19:13-44
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:9:5-77
+MERGED from [com.mob.push.plugins:r-meizu:5.0.2] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/c7d2f30f4ff2853a3b4c0ca01c72fc26/r-meizu-5.0.2/AndroidManifest.xml:9:5-77
+MERGED from [com.mob.push.plugins:r-meizu:5.0.2] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/c7d2f30f4ff2853a3b4c0ca01c72fc26/r-meizu-5.0.2/AndroidManifest.xml:9:5-77
+MERGED from [com.mob.push.plugins:r-fcm:23.2.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/06752d60fe51673e63a4a709f6c46da2/r-fcm-23.2.1/AndroidManifest.xml:10:5-77
+MERGED from [com.mob.push.plugins:r-fcm:23.2.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/06752d60fe51673e63a4a709f6c46da2/r-fcm-23.2.1/AndroidManifest.xml:10:5-77
+	android:name
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:9:22-74
+meta-data#MobPushTag
+ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:12:9-14:33
+	android:value
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:14:13-30
+	android:name
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:13:13-38
+service#com.mob.pushsdk.impl.MobPushJobService
+ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:16:9-19:72
+	android:exported
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:18:13-37
+	android:permission
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:19:13-69
+	android:name
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:17:13-66
+activity#com.mob.pushsdk.impl.MobPushActivity
+ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:21:9-25:75
+	android:excludeFromRecents
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:23:13-46
+	android:exported
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:24:13-37
+	android:theme
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:25:13-72
+	android:name
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:22:13-64
+receiver#com.mob.pushsdk.impl.MobLReceiver
+ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:27:9-34:20
+	android:process
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:30:13-34
+	android:exported
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:29:13-37
+	android:name
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:28:13-61
+intent-filter#action:name:action_rc_kpl
+ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:31:13-33:29
+action#action_rc_kpl
+ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:32:17-56
+	android:name
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:32:25-53
+receiver#com.mob.pushsdk.impl.NotifyActionReceiver
+ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:35:9-42:20
+	android:exported
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:37:13-37
+	android:name
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:36:13-69
+intent-filter#action:name:com.mob.push.intent.NOTIFICATION_DELETE+action:name:com.mob.push.intent.NOTIFICATION_OPENED
+ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:38:13-41:29
+action#com.mob.push.intent.NOTIFICATION_OPENED
+ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:39:17-82
+	android:name
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:39:25-79
+action#com.mob.push.intent.NOTIFICATION_DELETE
+ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:40:17-82
+	android:name
+		ADDED from [PushSDK-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f900aff591bd5da0df0db9a98ae03bf9/PushSDK-4.6.36/AndroidManifest.xml:40:25-79
+activity#com.mob.id.MobIDSYActivity
+ADDED from [MobCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/bef83c82ea3ea14df87ab9142d88d8d9/MobCore-2025.0606.1647/AndroidManifest.xml:9:3-17:14
+	android:exported
+		ADDED from [MobCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/bef83c82ea3ea14df87ab9142d88d8d9/MobCore-2025.0606.1647/AndroidManifest.xml:11:4-27
+	android:theme
+		ADDED from [MobCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/bef83c82ea3ea14df87ab9142d88d8d9/MobCore-2025.0606.1647/AndroidManifest.xml:12:4-74
+	android:name
+		ADDED from [MobCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/bef83c82ea3ea14df87ab9142d88d8d9/MobCore-2025.0606.1647/AndroidManifest.xml:10:4-45
+intent-filter#action:name:com.mob.id.app_lk+category:name:android.intent.category.DEFAULT
+ADDED from [MobCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/bef83c82ea3ea14df87ab9142d88d8d9/MobCore-2025.0606.1647/AndroidManifest.xml:13:4-16:20
+action#com.mob.id.app_lk
+ADDED from [MobCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/bef83c82ea3ea14df87ab9142d88d8d9/MobCore-2025.0606.1647/AndroidManifest.xml:14:5-48
+	android:name
+		ADDED from [MobCore-2025.0606.1647.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/bef83c82ea3ea14df87ab9142d88d8d9/MobCore-2025.0606.1647/AndroidManifest.xml:14:13-45
+service#com.mob.pushsdk.plugins.huawei.HuaweiPushService
+ADDED from [huaweibridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/82a0c6809a08db3bf249f5c0d8b4fa04/huaweibridge-4.6.36/AndroidManifest.xml:9:9-15:19
+MERGED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:26:9-33:19
+MERGED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:26:9-33:19
+	tools:node
+		ADDED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:29:13-32
+	android:exported
+		ADDED from [huaweibridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/82a0c6809a08db3bf249f5c0d8b4fa04/huaweibridge-4.6.36/AndroidManifest.xml:11:13-37
+	android:name
+		ADDED from [huaweibridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/82a0c6809a08db3bf249f5c0d8b4fa04/huaweibridge-4.6.36/AndroidManifest.xml:10:13-76
+intent-filter#action:name:com.huawei.push.action.MESSAGING_EVENT
+ADDED from [huaweibridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/82a0c6809a08db3bf249f5c0d8b4fa04/huaweibridge-4.6.36/AndroidManifest.xml:12:13-14:29
+action#com.huawei.push.action.MESSAGING_EVENT
+ADDED from [huaweibridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/82a0c6809a08db3bf249f5c0d8b4fa04/huaweibridge-4.6.36/AndroidManifest.xml:13:17-81
+	android:name
+		ADDED from [huaweibridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/82a0c6809a08db3bf249f5c0d8b4fa04/huaweibridge-4.6.36/AndroidManifest.xml:13:25-78
+uses-permission#com.amazon.device.messaging.permission.RECEIVE
+ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:8:5-86
+	android:name
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:8:22-83
+permission#${applicationId}.permission.RECEIVE_ADM_MESSAGE
+ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:10:5-12:47
+	android:protectionLevel
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:12:9-44
+	android:name
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:11:9-71
+permission#com.ohaola.sdk.push.demo.permission.RECEIVE_ADM_MESSAGE
+ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:10:5-12:47
+	android:protectionLevel
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:12:9-44
+	android:name
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:11:9-71
+uses-permission#${applicationId}.permission.RECEIVE_ADM_MESSAGE
+ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:14:5-87
+	android:name
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:14:22-84
+uses-permission#com.ohaola.sdk.push.demo.permission.RECEIVE_ADM_MESSAGE
+ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:14:5-87
+	android:name
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:14:22-84
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:15:5-68
+MERGED from [com.mob.push.plugins:r-fcm:23.2.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/06752d60fe51673e63a4a709f6c46da2/r-fcm-23.2.1/AndroidManifest.xml:11:5-68
+MERGED from [com.mob.push.plugins:r-fcm:23.2.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/06752d60fe51673e63a4a709f6c46da2/r-fcm-23.2.1/AndroidManifest.xml:11:5-68
+	android:name
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:15:22-65
+amazon:enable-feature
+ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:19:9-21:40
+	android:required
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:21:13-37
+	android:name
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:20:13-55
+service#com.mob.pushsdk.plugins.amazon.ADMHandlerJobBase
+ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:23:9-26:72
+	android:exported
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:25:13-37
+	android:permission
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:26:13-69
+	android:name
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:24:13-76
+service#com.mob.pushsdk.plugins.amazon.ADMHandlerBase
+ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:27:9-29:40
+	android:exported
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:29:13-37
+	android:name
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:28:13-73
+receiver#com.mob.pushsdk.plugins.amazon.ADMPushReceiver
+ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:31:9-41:20
+	android:exported
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:33:13-36
+	android:permission
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:34:13-77
+	android:name
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:32:13-74
+intent-filter#action:name:com.amazon.device.messaging.intent.RECEIVE+action:name:com.amazon.device.messaging.intent.REGISTRATION+category:name:${applicationId}
+ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:35:13-40:29
+intent-filter#action:name:com.amazon.device.messaging.intent.RECEIVE+action:name:com.amazon.device.messaging.intent.REGISTRATION+category:name:com.ohaola.sdk.push.demo
+ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:35:13-40:29
+action#com.amazon.device.messaging.intent.REGISTRATION
+ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:36:17-90
+	android:name
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:36:25-87
+action#com.amazon.device.messaging.intent.RECEIVE
+ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:37:17-85
+	android:name
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:37:25-82
+category#${applicationId}
+ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:39:17-61
+	android:name
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:39:27-58
+category#com.ohaola.sdk.push.demo
+ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:39:17-61
+	android:name
+		ADDED from [amazonbridge-4.6.36.aar] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/f871c9bf5069fb2342fd3adc8d9b8e5f/amazonbridge-4.6.36/AndroidManifest.xml:39:27-58
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:9:5-77
+	android:name
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:9:22-74
+instrumentation
+ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:11:5-14:134
+	android:targetProcesses
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:14:9-131
+	android:targetPackage
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:13:9-49
+	android:name
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:12:9-57
+service#cc.df.component.DfService
+ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:17:9-24:19
+	android:process
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:20:13-34
+	android:exported
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:19:13-36
+	android:name
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:18:13-53
+intent-filter#action:name:${applicationId}.monitor.BIND_SERVICE
+ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:21:13-23:29
+intent-filter#action:name:com.ohaola.sdk.push.demo.monitor.BIND_SERVICE
+ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:21:13-23:29
+action#${applicationId}.monitor.BIND_SERVICE
+ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:22:17-80
+	android:name
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:22:25-77
+action#com.ohaola.sdk.push.demo.monitor.BIND_SERVICE
+ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:22:17-80
+	android:name
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:22:25-77
+service#cc.df.component.AssistService1
+ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:25:9-28:37
+	android:process
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:28:13-34
+	android:exported
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:27:13-36
+	android:name
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:26:13-58
+service#cc.df.component.AssistService2
+ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:29:9-32:37
+	android:process
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:32:13-34
+	android:exported
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:31:13-36
+	android:name
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:30:13-58
+service#cc.df.notification.NotifyResidentService
+ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:33:9-35:37
+	android:process
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:35:13-34
+	android:name
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:34:13-68
+service#cc.df.component.CloseNotifyService
+ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:36:9-40:37
+	android:process
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:40:13-34
+	android:enabled
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:38:13-35
+	android:exported
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:39:13-37
+	android:name
+		ADDED from [com.mob.push.dependency:LPK:2.0.5] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/863b6773dacb6216d86e28e7a6fe0a55/LPK-2.0.5/AndroidManifest.xml:37:13-62
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+IMPLIED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:2:1-424:12 reason: cc.df has a targetSdkVersion < 4
+uses-permission#android.permission.READ_PHONE_STATE
+IMPLIED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:2:1-424:12 reason: cc.df has a targetSdkVersion < 4
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+IMPLIED from /Users/yanyuhang/Project/AndroidProject/MobPush-Android/app/src/main/AndroidManifest.xml:2:1-424:12 reason: cc.df requested WRITE_EXTERNAL_STORAGE
+permission#${applicationId}.permission.MIPUSH_RECEIVE
+ADDED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:9:5-11:47
+	android:protectionLevel
+		ADDED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:11:9-44
+	android:name
+		ADDED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:10:9-66
+permission#com.ohaola.sdk.push.demo.permission.MIPUSH_RECEIVE
+ADDED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:9:5-11:47
+	android:protectionLevel
+		ADDED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:11:9-44
+	android:name
+		ADDED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:10:9-66
+uses-permission#${applicationId}.permission.MIPUSH_RECEIVE
+ADDED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:12:5-82
+	android:name
+		ADDED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:12:22-79
+uses-permission#com.ohaola.sdk.push.demo.permission.MIPUSH_RECEIVE
+ADDED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:12:5-82
+	android:name
+		ADDED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:12:22-79
+service#com.xiaomi.mipush.sdk.PushMessageHandler
+ADDED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:15:9-19:78
+	android:enabled
+		ADDED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:17:13-35
+	android:exported
+		ADDED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:18:13-36
+	android:permission
+		ADDED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:19:13-75
+	android:name
+		ADDED from [com.mob.push.plugins:r-xiaomi:6.0.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/93accc2ec4dbf395c808733fdef4dee1/r-xiaomi-6.0.1/AndroidManifest.xml:16:13-68
+permission#${applicationId}.permission.PROCESS_PUSH_MSG
+ADDED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:10:5-12:47
+	android:protectionLevel
+		ADDED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:12:9-44
+	android:name
+		ADDED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:11:9-68
+permission#com.ohaola.sdk.push.demo.permission.PROCESS_PUSH_MSG
+ADDED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:10:5-12:47
+	android:protectionLevel
+		ADDED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:12:9-44
+	android:name
+		ADDED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:11:9-68
+receiver#com.mob.pushsdk.huawei.service.PushReceiver
+ADDED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:15:9-24:20
+	android:exported
+		ADDED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:18:13-36
+	android:permission
+		ADDED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:19:13-82
+	android:directBootAware
+		ADDED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:17:13-43
+	android:name
+		ADDED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:16:13-71
+intent-filter#action:name:com.huawei.android.push.intent.RECEIVE+action:name:com.huawei.android.push.intent.REGISTRATION
+ADDED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:20:13-23:29
+action#com.huawei.android.push.intent.REGISTRATION
+ADDED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:21:17-86
+	android:name
+		ADDED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:21:25-83
+action#com.huawei.android.push.intent.RECEIVE
+ADDED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:22:17-81
+	android:name
+		ADDED from [com.mob.push.plugins:r-huawei:6.12.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml:22:25-78
+uses-permission#android.permission.INTERNET
+ADDED from [com.mob.push.plugins:r-meizu:5.0.2] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/c7d2f30f4ff2853a3b4c0ca01c72fc26/r-meizu-5.0.2/AndroidManifest.xml:10:5-67
+	android:name
+		ADDED from [com.mob.push.plugins:r-meizu:5.0.2] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/c7d2f30f4ff2853a3b4c0ca01c72fc26/r-meizu-5.0.2/AndroidManifest.xml:10:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.mob.push.plugins:r-meizu:5.0.2] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/c7d2f30f4ff2853a3b4c0ca01c72fc26/r-meizu-5.0.2/AndroidManifest.xml:11:5-79
+MERGED from [com.mob.push.plugins:r-fcm:23.2.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/06752d60fe51673e63a4a709f6c46da2/r-fcm-23.2.1/AndroidManifest.xml:9:5-79
+MERGED from [com.mob.push.plugins:r-fcm:23.2.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/06752d60fe51673e63a4a709f6c46da2/r-fcm-23.2.1/AndroidManifest.xml:9:5-79
+	android:name
+		ADDED from [com.mob.push.plugins:r-meizu:5.0.2] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/c7d2f30f4ff2853a3b4c0ca01c72fc26/r-meizu-5.0.2/AndroidManifest.xml:11:22-76
+uses-permission#com.meizu.flyme.permission.PUSH
+ADDED from [com.mob.push.plugins:r-meizu:5.0.2] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/c7d2f30f4ff2853a3b4c0ca01c72fc26/r-meizu-5.0.2/AndroidManifest.xml:12:5-71
+	android:name
+		ADDED from [com.mob.push.plugins:r-meizu:5.0.2] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/c7d2f30f4ff2853a3b4c0ca01c72fc26/r-meizu-5.0.2/AndroidManifest.xml:12:22-68
+uses-permission#com.google.android.c2dm.permission.RECEIVE
+ADDED from [com.mob.push.plugins:r-fcm:23.2.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/06752d60fe51673e63a4a709f6c46da2/r-fcm-23.2.1/AndroidManifest.xml:13:5-82
+	android:name
+		ADDED from [com.mob.push.plugins:r-fcm:23.2.1] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/06752d60fe51673e63a4a709f6c46da2/r-fcm-23.2.1/AndroidManifest.xml:13:22-79
+meta-data#sdkVersion
+ADDED from [com.mob.push.plugins:oppo:3.5.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/efaf0280d6a9fdc875be9c9cd19186f9/oppo-3.5.3/AndroidManifest.xml:12:9-14:36
+	android:value
+		ADDED from [com.mob.push.plugins:oppo:3.5.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/efaf0280d6a9fdc875be9c9cd19186f9/oppo-3.5.3/AndroidManifest.xml:14:13-33
+	android:name
+		ADDED from [com.mob.push.plugins:oppo:3.5.3] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/efaf0280d6a9fdc875be9c9cd19186f9/oppo-3.5.3/AndroidManifest.xml:13:13-38
+service#com.vivo.push.sdk.service.CommandClientService
+ADDED from [com.mob.push.plugins:r-vivo:4.0.4] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/d742bba6deb40160b73086df1aa55470/r-vivo-4.0.4/AndroidManifest.xml:10:9-13:71
+	android:exported
+		ADDED from [com.mob.push.plugins:r-vivo:4.0.4] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/d742bba6deb40160b73086df1aa55470/r-vivo-4.0.4/AndroidManifest.xml:12:13-36
+	android:permission
+		ADDED from [com.mob.push.plugins:r-vivo:4.0.4] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/d742bba6deb40160b73086df1aa55470/r-vivo-4.0.4/AndroidManifest.xml:13:13-68
+	android:name
+		ADDED from [com.mob.push.plugins:r-vivo:4.0.4] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/d742bba6deb40160b73086df1aa55470/r-vivo-4.0.4/AndroidManifest.xml:11:13-74
+uses-permission#com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO
+ADDED from [com.mob.push.plugins:r-honor:8.0.12307] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/e6388a88916a799a4ceffe3e684265e1/r-honor-8.0.12307/AndroidManifest.xml:9:5-95
+	android:name
+		ADDED from [com.mob.push.plugins:r-honor:8.0.12307] /Users/yanyuhang/.gradle/caches/transforms-2/files-2.1/e6388a88916a799a4ceffe3e684265e1/r-honor-8.0.12307/AndroidManifest.xml:9:22-92

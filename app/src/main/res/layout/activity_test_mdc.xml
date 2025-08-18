@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:focusable="true"
+    android:focusableInTouchMode="true">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/back"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingRight="30dp"
+                android:text="返回" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginTop="10dp"
+                android:text="oaid(若未显示，请先在设置里面同意隐私协议):"
+                android:textColor="@color/colorAccent" />
+
+            <EditText
+                android:id="@+id/oaid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="未获取到oaid" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginTop="10dp"
+                android:text="link地址:"
+                android:textColor="@color/colorAccent" />
+
+            <EditText
+                android:id="@+id/scheme_et"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="请输入scheme:" />
+
+            <Button
+                android:id="@+id/scene_1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="left|center_vertical"
+                android:text="正常点击场景(直接打开link页面)" />
+
+            <Button
+                android:id="@+id/scene_5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="left"
+                android:text="补量模拟场景（点击按钮之后，将开启）：\n1、home、\n2、延迟200ms，启动link、\n 3、等待（正常补量时不等待，若有需要可以在下面输入框中输入）\n4、home" />
+
+            <Button
+                android:id="@+id/scene_3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="left"
+                android:text="特殊场景1: \n应用启动后，立马home。\n备注：home按键为代码操作，多次测试此场景的话，可以在home之后几秒杀掉应用" />
+
+            <Button
+                android:id="@+id/scene_4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="left"
+                android:text="特殊场景2:\n 1. 打开dp，立马home\n2. 延迟500ms，再打开dp，立马home\n3. 延迟500ms，再打开dp，立马home。\n备注：home按键为代码操作，点击次按钮后会自动连续操作10次，中间有可能切换home失败，\n若要多次测试此场景，可以在点击按钮之后等10s以上杀死应用再测试" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginTop="10dp"
+                android:text="点击按钮后多少秒开始执行(单位秒):"
+                android:textColor="@color/colorAccent" />
+
+            <EditText
+                android:id="@+id/delay_time"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:text="0" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="5dp"
+                android:layout_marginTop="10dp"
+                android:text="home和启动scheme间隔时间(单位毫秒)："
+                android:textColor="@color/colorAccent" />
+
+            <EditText
+                android:id="@+id/home_scheme_delay_time"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:text="0" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/hint"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:ellipsize="marquee"
+            android:gravity="center"
+            android:scrollHorizontally="true"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:singleLine="true"
+            android:text="仅供测试,禁止对外"
+            android:textColor="@color/colorAccent"
+            android:textSize="50sp"
+            android:textStyle="bold" />
+    </FrameLayout>
+
+</ScrollView>

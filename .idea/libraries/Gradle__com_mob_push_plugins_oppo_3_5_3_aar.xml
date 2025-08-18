@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="Gradle: com.mob.push.plugins:oppo:3.5.3@aar" external-system-id="GRADLE">
+    <ANNOTATIONS>
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/efaf0280d6a9fdc875be9c9cd19186f9/oppo-3.5.3/annotations.zip!/" />
+    </ANNOTATIONS>
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/efaf0280d6a9fdc875be9c9cd19186f9/oppo-3.5.3/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/efaf0280d6a9fdc875be9c9cd19186f9/oppo-3.5.3/res" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/efaf0280d6a9fdc875be9c9cd19186f9/oppo-3.5.3/AndroidManifest.xml" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

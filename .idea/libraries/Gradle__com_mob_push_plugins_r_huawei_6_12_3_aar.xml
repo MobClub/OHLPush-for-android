@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="Gradle: com.mob.push.plugins:r-huawei:6.12.3@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-2/files-2.1/865328bafc1787c08a327fa36eafd5ec/r-huawei-6.12.3/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

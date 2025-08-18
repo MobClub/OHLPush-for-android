@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".TestActivity"
+    android:orientation="vertical">
+    <include layout="@layout/title_bar" />
+    <Button
+        android:id="@+id/single_thread_derangement_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="同线程随机乱序" />
+
+    <Button
+        android:id="@+id/multi_thread_derangement_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="多线程随机乱序" />
+    <Button
+        android:id="@+id/start_lpk_btn"
+        style="@style/setting_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/margin_l"
+        android:text="@string/start_lpk" />
+
+    <Button
+        android:id="@+id/stop_lpk_btn"
+        style="@style/setting_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/margin_l"
+        android:text="@string/stop_lpk" />
+
+    <Button
+        android:id="@+id/main_thread_derangement_btn"
+        style="@style/setting_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/margin_l"
+        android:text="主线程乱序调用" />
+</LinearLayout>

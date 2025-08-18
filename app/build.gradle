@@ -1,0 +1,195 @@
+apply plugin: 'com.android.application'
+apply from: '../buildCommon.gradle'
+apply plugin: 'com.mob.sdk'
+//apply plugin: 'cn.fly.sdk'
+try {
+    String tmpParams = getProperty("custom_params")
+    String[] params = tmpParams.split(",")
+    params.each {item->
+        MobSDK.spEdition(item)
+    }
+} catch(Throwable t) {}
+
+// 在MobSDK的扩展中注册MobPush的相关信息
+MobSDK {
+//FlySDK {
+    appKey "2dbe655e88c80"
+    appSecret "a7b9f1918c596eacbff8a172ba8ed158"
+
+    gui true
+    mmc true
+    MobPush {
+//        version '4.5.2'
+        pro true
+        debugLevel 4
+        lpk true
+        devInfo {
+            XIAOMI {
+                appId "2882303761518360245"
+                appKey "5501836067245"
+//                exempt true
+            }
+
+            HUAWEI {
+                appId "115016075"
+                version "6.13.0.300"
+//                OnlyCore true
+//                exempt true
+            }
+
+            MEIZU {
+                appId "155987"
+                appKey "9e7a2624bf4b48519312a6db6dbeecbc"
+//                exempt true
+            }
+
+            FCM {
+                //设置默认推送通知显示图标
+                version "23.0.7"
+                iconRes "@mipmap/default_ic_launcher"
+//                exempt true
+//                OnlyCore true
+            }
+
+            OPPO {
+                version '3.5.3'
+                appKey "06bcbe07cde84b3391d5f7d59eb894ad"
+                appSecret "4085fd5d0fab4fb390fcae63600cea32"
+//                exempt true
+            }
+
+            VIVO {
+                appId "105953473"
+                appKey "651cbab86ba78791edd7706ec76a3722"
+//                exempt true
+            }
+            HONOR {
+                appId '104517139'
+//                exempt true
+            }
+            AMAZON{
+            }
+        }
+    }
+}
+dependencies {
+    //oppo 3.0.0需要依赖
+//    implementation 'com.google.code.gson:gson:2.6.2'
+//    implementation 'commons-codec:commons-codec:1.6'
+//    implementation 'androidx.annotation:annotation:1.1.0'
+    implementation 'androidx.appcompat:appcompat:1.1.0'
+    implementation 'com.tencent.bugly:crashreport:latest.release'
+    implementation 'com.google.code.gson:gson:2.6.2'
+    implementation 'commons-codec:commons-codec:1.6'
+    implementation 'androidx.annotation:annotation:1.1.0'
+
+    implementation fileTree(dir: 'abroadlibs', includes: ['*.aar', '*.jar'])
+    implementation fileTree(dir: 'libs', includes: ['*.aar', '*.jar'])
+
+//    implementation 'com.google.firebase:firebase-annotations:16.1.0'
+//    implementation 'com.google.firebase:firebase-common:20.2.0'
+//    implementation 'com.google.firebase:firebase-components:17.0.1'
+//    implementation 'com.google.firebase:firebase-datatransport:18.1.7'
+//    implementation 'com.google.firebase:firebase-encoders:17.0.0'
+//    implementation 'com.google.firebase:firebase-encoders-json:18.0.0'
+//    implementation 'com.google.firebase:firebase-encoders-proto:16.0.0'
+//    implementation 'com.google.firebase:firebase-iid-interop:17.1.0'
+//    implementation 'com.google.firebase:firebase-installations:17.1.0'
+//    implementation 'com.google.firebase:firebase-installations-interop:17.1.0'
+//    implementation 'com.google.firebase:firebase-measurement-connector:19.0.0'
+//    implementation 'com.google.firebase:firebase-messaging:23.1.0'
+//    implementation 'com.google.errorprone:error_prone_annotations:2.9.0'
+//
+//    implementation 'com.google.android.datatransport:transport-api:3.0.0'
+//    implementation 'com.google.android.datatransport:transport-backend-cct:3.1.8'
+//    implementation 'com.google.android.datatransport:transport-runtime:3.1.8'
+//
+//    implementation 'com.google.android.gms:play-services-base:18.0.1'
+//    implementation 'com.google.android.gms:play-services-basement:18.1.0'
+//    implementation 'com.google.android.gms:play-services-cloud-messaging:17.0.1'
+//    implementation 'com.google.android.gms:play-services-stats:17.0.2'
+//    implementation 'com.google.android.gms:play-services-tasks:18.0.1'
+
+//    implementation 'com.huawei.hms:push:6.9.0.300'
+//    implementation 'com.huawei.agconnect:agconnect-core:1.7.3.302'
+//    implementation 'com.huawei.android.hms:security-encrypt:1.2.0.303'
+//    implementation 'com.huawei.android.hmf:tasks:1.5.0.300'
+//    implementation 'com.huawei.android.hms:base:6.6.0.300'
+//    implementation 'com.huawei.android.hms:baselegacyapi:6.6.0.300'
+//    implementation 'com.huawei.android.hms:device:6.6.0.300'
+//    implementation 'com.huawei.android.hms:hatool:6.6.0.300'
+//    implementation 'com.huawei.android.hms:log:6.6.0.300'
+//    implementation 'com.huawei.android.hms:network-common:6.0.2.300'
+//    implementation 'com.huawei.android.hms:network-framework-compat:6.0.2.300'
+//    implementation 'com.huawei.android.hms:network-grs:6.0.2.300'
+//    implementation 'com.huawei.android.hms:opendevice:6.9.0.300'
+//    implementation 'com.huawei.android.hms:stats:6.6.0.300'
+//    implementation 'com.huawei.android.hms:security-base:1.2.0.310'
+
+
+//    implementation 'com.mob.push.plugins:r-oppo:3.5.2@aar'
+//    implementation 'com.mob.push.plugins:r-xiaomi:6.0.1@aar'
+//
+//    implementation 'com.mob.push.plugins:r-meizu:5.0.2@aar'
+//
+//    implementation 'com.mob.push.plugins:r-fcm:23.2.1@aar'
+//    implementation 'com.mob.push.plugins:r-huawei:6.12.3@aar'
+//    implementation 'com.mob.push.plugins:r-honor:8.0.12307@aar'
+}
+
+configurations.all {
+//    exclude group: 'com.mob.push.bridge', module: 'fcmbridge'
+//    exclude group: 'com.mob.push.bridge', module: 'huaweibridge'
+//    exclude group: 'com.mob' ,module:'MobCoreULT'
+//    exclude group: 'com.mob' ,module:'MobSupportV1'
+//    exclude group: 'com.mob' ,module:'MobGUIULT'
+    exclude group: 'com.mob.push.support', module: 'huaweibridge'
+    exclude group: 'com.mob.push.support', module: 'honorbridge'
+    exclude group: 'com.mob.push.support', module: 'fcmbridge'
+    exclude group: 'com.mob.push.support', module: 'xiaomibridge'
+    exclude group: 'com.mob.push.support', module: 'meizubridge'
+    exclude group: 'com.mob.push.support', module: 'oppobridge'
+    exclude group: 'com.mob.push.support', module: 'vivobridge'
+    exclude group: 'com.mob.push.support', module: 'amazonbridge'
+    exclude group: 'com.mob', module: 'PushSDK'
+//    exclude group: 'com.google.firebase', module: 'firebase-annotations'
+//    exclude group: 'com.google.firebase', module: 'firebase-datatransport'
+//    exclude group: 'com.google.firebase', module: 'firebase-encoders'
+//    exclude group: 'com.google.firebase', module: 'firebase-encoders-json'
+//    exclude group: 'com.google.firebase', module: 'firebase-encoders-proto'
+//    exclude group: 'com.google.errorprone', module: 'error_prone_annotations'
+//    exclude group: 'com.google.android.datatransport', module: 'transport-backend-cct'
+//    exclude group: 'com.google.android.datatransport', module: 'transport-runtime'
+//    exclude group: 'com.google.android.gms', module: 'play-services-base'
+//
+//
+//    exclude group: 'com.huawei.hms', module: 'ui'
+//    exclude group: 'com.huawei.hms', module: 'availableupdate'
+//    exclude group: 'com.huawei.android.hms', module: 'security-ssl'
+//    exclude group: 'com.huawei.android.hms', module: 'security-encrypt'
+//    exclude group: 'com.huawei.agconnect', module: 'agconnect-core'
+//    exclude group: 'com.huawei.hms', module: 'security-encrypt'
+//    exclude group: 'com.huawei.hms', module: 'security-ssl'
+//    exclude group: 'com.huawei.hmf', module: 'tasks'
+//    exclude group: 'com.huawei.hms', module: 'base'
+//    exclude group: 'com.huawei.hms', module: 'baselegacyapi'
+//    exclude group: 'com.huawei.hms', module: 'device'
+//    exclude group: 'com.huawei.hms', module: 'hatool'
+//    exclude group: 'com.huawei.hms', module: 'log'
+//    exclude group: 'com.huawei.hms', module: 'network-common'
+//    exclude group: 'com.huawei.hms', module: 'network-framework-compat'
+//    exclude group: 'com.huawei.hms', module: 'network-grs'
+//    exclude group: 'com.huawei.hms', module: 'stats'
+
+//    exclude group: 'com.mob.push.plugins', module: 'oppo'
+//    exclude group: 'com.mob.push.plugins', module: 'xiaomi'
+
+    exclude group: 'com.mob', module: 'MobCoreTA'
+    exclude group: 'com.mob', module: 'MobSupportTA'
+    exclude group: 'com.mob', module: 'MobGUITA'
+    exclude group: 'com.mob', module: 'MobIDSTA'
+    exclude group: 'cn.fly', module: 'FlyCoreTA'
+    exclude group: 'cn.fly', module: 'FlyIDSTA'
+}
+
+apply plugin: 'com.google.gms.google-services'
