@@ -20,6 +20,9 @@
 -keep class com.mob.**{*;}
 -dontwarn com.mob.**
 
+-keep class com.ohaola.sdk.**{*;}
+-dontwarn com.ohaola.sdk.**
+
 -keep class android.os.SystemProperties
 -dontwarn android.os.SystemProperties
 -keep class com.huawei.**{*;}
@@ -78,14 +81,14 @@
 -keep class com.vivo.push.**{*; }
 -keep class com.vivo.vms.**{*; }
 -keep class com.hihonor.push.**{*; }
--keep class com.mob.pushsdk.plugins.vivo.PushVivoReceiver{*;}
+-keep class com.ohaola.sdk.push.plugins.vivo.PushVivoReceiver{*;}
 
 
 -keep class com.meizu.cloud.pushsdk.MzPushMessageReceiver{
 public *;
 }
 
--keep class com.mob.pushsdk.plugins.xiaomi.PushXiaoMiRevicer {*;}
+-keep class com.ohaola.sdk.push.plugins.xiaomi.PushXiaoMiRevicer {*;}
 -dontwarn com.xiaomi.push.**
 
 -keep public class * extends android.app.Service

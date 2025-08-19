@@ -13,8 +13,8 @@ try {
 // 在MobSDK的扩展中注册MobPush的相关信息
 MobSDK {
 //FlySDK {
-    appKey "2dbe655e88c80"
-    appSecret "a7b9f1918c596eacbff8a172ba8ed158"
+    appKey "11d9014c7a3909"
+    appSecret "ecdded75781ee3fdf9cde0f8afa6282f"
 
     gui true
     mmc true
@@ -51,8 +51,8 @@ MobSDK {
             }
 
             VIVO {
-                appId "105953473"
-                appKey "651cbab86ba78791edd7706ec76a3722"
+                appId "18568"
+                appKey "9b01729c-6140-4ad3-ac79-4c4543e12130"
             }
             HONOR {
                 appId '104517139'
@@ -174,12 +174,12 @@ configurations.all {
 //    exclude group: 'com.mob.push.plugins', module: 'oppo'
 //    exclude group: 'com.mob.push.plugins', module: 'xiaomi'
 
-//    exclude group: 'com.mob', module: 'MobCoreTA'
-//    exclude group: 'com.mob', module: 'MobSupportTA'
-//    exclude group: 'com.mob', module: 'MobGUITA'
-//    exclude group: 'com.mob', module: 'MobIDSTA'
-//    exclude group: 'cn.fly', module: 'FlyCoreTA'
-//    exclude group: 'cn.fly', module: 'FlyIDSTA'
+//    exclude group: 'com.mob', module: 'MobCorePOS'
+//    exclude group: 'com.mob', module: 'MobSupportPOS'
+//    exclude group: 'com.mob', module: 'MobGUIPOS'
+//    exclude group: 'com.mob', module: 'MobIDSPOS'
+//    exclude group: 'cn.fly', module: 'FlyCorePOS'
+//    exclude group: 'cn.fly', module: 'FlyIDSPOS'
 }
 
 apply plugin: 'com.google.gms.google-services'
