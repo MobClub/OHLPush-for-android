@@ -118,6 +118,7 @@
             android:text="@string/set_channel_Token" />
 
         <Button
+            android:visibility="gone"
             android:id="@+id/setSite_cn"
             style="@style/setting_btn"
             android:layout_width="match_parent"
@@ -126,6 +127,7 @@
             android:text="@string/set_app_site_cn" />
 
         <Button
+            android:visibility="gone"
             android:id="@+id/setSite_xjp"
             style="@style/setting_btn"
             android:layout_width="match_parent"

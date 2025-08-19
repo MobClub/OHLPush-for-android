@@ -2,11 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/MobPush-Android.iml" filepath="$PROJECT_DIR$/.idea/modules/MobPush-Android.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/MobPush-Android.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/MobPush-Android.app.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/MobPush-Android.app.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/MobPush-Android.app.androidTest.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/MobPush-Android.app.main.iml" filepath="$PROJECT_DIR$/.idea/modules/app/MobPush-Android.app.main.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/MobPush-Android.app.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/MobPush-Android.app.unitTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/MobPush-OverSea-Android.iml" filepath="$PROJECT_DIR$/.idea/modules/MobPush-OverSea-Android.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/MobPush-OverSea-Android.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/MobPush-OverSea-Android.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/MobPush-OverSea-Android.app.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/MobPush-OverSea-Android.app.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/MobPush-OverSea-Android.app.main.iml" filepath="$PROJECT_DIR$/.idea/modules/app/MobPush-OverSea-Android.app.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/MobPush-OverSea-Android.app.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/MobPush-OverSea-Android.app.unitTest.iml" />
     </modules>
   </component>
 </project>

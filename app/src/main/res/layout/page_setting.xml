@@ -481,6 +481,7 @@
             android:text="@string/isNotificationsEnabled" />
 
         <Button
+            android:visibility="gone"
             android:id="@+id/bind_custom_kv"
             style="@style/setting_btn"
             android:layout_width="match_parent"
@@ -491,6 +492,7 @@
             android:text="@string/update_custom_key" />
 
         <Button
+            android:visibility="gone"
             android:id="@+id/unbind_custom_kv"
             style="@style/setting_btn"
             android:layout_width="match_parent"
@@ -501,6 +503,7 @@
             android:text="@string/delete_custom_key" />
 
         <Button
+            android:visibility="gone"
             android:id="@+id/delete_all_custom_key"
             style="@style/setting_btn"
             android:layout_width="match_parent"
@@ -566,6 +569,7 @@
         </LinearLayout>
 
         <Button
+            android:visibility="gone"
             android:id="@+id/but_gf_open"
             style="@style/setting_btn"
             android:layout_width="match_parent"
@@ -574,6 +578,7 @@
             android:text="打开地理围栏" />
 
         <Button
+            android:visibility="gone"
             android:id="@+id/but_gf_close"
             style="@style/setting_btn"
             android:layout_width="match_parent"
@@ -582,6 +587,7 @@
             android:text="关闭地理围栏" />
 
         <Button
+            android:visibility="gone"
             android:id="@+id/but_gf_get"
             style="@style/setting_btn"
             android:layout_width="match_parent"
@@ -590,6 +596,7 @@
             android:text="获取地理围栏开关状态" />
 
         <LinearLayout
+            android:visibility="gone"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="@dimen/margin_m"
