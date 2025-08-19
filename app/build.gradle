@@ -18,8 +18,7 @@ MobSDK {
 
     gui true
     mmc true
-    MobPush {
-//        version '4.5.2'
+    OHLPush {
         pro true
         debugLevel 4
         lpk true
@@ -27,45 +26,36 @@ MobSDK {
             XIAOMI {
                 appId "2882303761518360245"
                 appKey "5501836067245"
-//                exempt true
             }
 
             HUAWEI {
                 appId "115016075"
                 version "6.13.0.300"
-//                OnlyCore true
-//                exempt true
             }
 
             MEIZU {
                 appId "155987"
                 appKey "9e7a2624bf4b48519312a6db6dbeecbc"
-//                exempt true
             }
 
             FCM {
                 //设置默认推送通知显示图标
                 version "23.0.7"
                 iconRes "@mipmap/default_ic_launcher"
-//                exempt true
-//                OnlyCore true
             }
 
             OPPO {
                 version '3.5.3'
                 appKey "06bcbe07cde84b3391d5f7d59eb894ad"
                 appSecret "4085fd5d0fab4fb390fcae63600cea32"
-//                exempt true
             }
 
             VIVO {
                 appId "105953473"
                 appKey "651cbab86ba78791edd7706ec76a3722"
-//                exempt true
             }
             HONOR {
                 appId '104517139'
-//                exempt true
             }
             AMAZON{
             }
@@ -74,9 +64,9 @@ MobSDK {
 }
 dependencies {
     //oppo 3.0.0需要依赖
-//    implementation 'com.google.code.gson:gson:2.6.2'
-//    implementation 'commons-codec:commons-codec:1.6'
-//    implementation 'androidx.annotation:annotation:1.1.0'
+    implementation 'com.google.code.gson:gson:2.6.2'
+    implementation 'commons-codec:commons-codec:1.6'
+    implementation 'androidx.annotation:annotation:1.1.0'
     implementation 'androidx.appcompat:appcompat:1.1.0'
     implementation 'com.tencent.bugly:crashreport:latest.release'
     implementation 'com.google.code.gson:gson:2.6.2'
@@ -143,15 +133,15 @@ configurations.all {
 //    exclude group: 'com.mob' ,module:'MobCoreULT'
 //    exclude group: 'com.mob' ,module:'MobSupportV1'
 //    exclude group: 'com.mob' ,module:'MobGUIULT'
-    exclude group: 'com.mob.push.support', module: 'huaweibridge'
-    exclude group: 'com.mob.push.support', module: 'honorbridge'
-    exclude group: 'com.mob.push.support', module: 'fcmbridge'
-    exclude group: 'com.mob.push.support', module: 'xiaomibridge'
-    exclude group: 'com.mob.push.support', module: 'meizubridge'
-    exclude group: 'com.mob.push.support', module: 'oppobridge'
-    exclude group: 'com.mob.push.support', module: 'vivobridge'
-    exclude group: 'com.mob.push.support', module: 'amazonbridge'
-    exclude group: 'com.mob', module: 'PushSDK'
+//    exclude group: 'com.mob.push.support', module: 'huaweibridge'
+//    exclude group: 'com.mob.push.support', module: 'honorbridge'
+//    exclude group: 'com.mob.push.support', module: 'fcmbridge'
+//    exclude group: 'com.mob.push.support', module: 'xiaomibridge'
+//    exclude group: 'com.mob.push.support', module: 'meizubridge'
+//    exclude group: 'com.mob.push.support', module: 'oppobridge'
+//    exclude group: 'com.mob.push.support', module: 'vivobridge'
+//    exclude group: 'com.mob.push.support', module: 'amazonbridge'
+//    exclude group: 'com.mob', module: 'PushSDK'
 //    exclude group: 'com.google.firebase', module: 'firebase-annotations'
 //    exclude group: 'com.google.firebase', module: 'firebase-datatransport'
 //    exclude group: 'com.google.firebase', module: 'firebase-encoders'
