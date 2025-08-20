@@ -73,7 +73,7 @@ dependencies {
     implementation 'commons-codec:commons-codec:1.6'
     implementation 'androidx.annotation:annotation:1.1.0'
 
-//    implementation fileTree(dir: 'debuglib', includes: ['*.aar', '*.jar'])
+    implementation fileTree(dir: 'debuglib', includes: ['*.aar', '*.jar'])
     implementation fileTree(dir: 'libs', includes: ['*.aar', '*.jar'])
 
 //    implementation 'com.google.firebase:firebase-annotations:16.1.0'
@@ -174,12 +174,12 @@ configurations.all {
 //    exclude group: 'com.mob.push.plugins', module: 'oppo'
 //    exclude group: 'com.mob.push.plugins', module: 'xiaomi'
 
-//    exclude group: 'com.mob', module: 'MobCorePOS'
-//    exclude group: 'com.mob', module: 'MobSupportPOS'
-//    exclude group: 'com.mob', module: 'MobGUIPOS'
-//    exclude group: 'com.mob', module: 'MobIDSPOS'
-//    exclude group: 'cn.fly', module: 'FlyCorePOS'
-//    exclude group: 'cn.fly', module: 'FlyIDSPOS'
+    exclude group: 'com.mob', module: 'MobCorePOS'
+    exclude group: 'com.mob', module: 'MobSupportPOS'
+    exclude group: 'com.mob', module: 'MobGUIPOS'
+    exclude group: 'com.mob', module: 'MobIDSPOS'
+    exclude group: 'cn.fly', module: 'FlyCorePOS'
+    exclude group: 'cn.fly', module: 'FlyIDSPOS'
 }
 
 apply plugin: 'com.google.gms.google-services'
