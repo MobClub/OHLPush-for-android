@@ -13,7 +13,7 @@ try {
 // 在MobSDK的扩展中注册MobPush的相关信息
 MobSDK {
 //FlySDK {
-    appKey "11d9014c7a3909"
+    appKey "11d90554ab605e"
     appSecret "ecdded75781ee3fdf9cde0f8afa6282f"
 
     gui true
